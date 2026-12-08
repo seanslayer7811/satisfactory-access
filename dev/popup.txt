@@ -1,0 +1,765 @@
+Focus chain:
+  SObjectWidget <Widget_Window_ContentBackground_DarkMode_C Widget_Window_ContentBackground_DarkMode> focusable
+  SOverlay
+  SVerticalBox
+  SOverlay
+  SBox
+  SHorizontalBox
+  SConstraintCanvas
+  SVerticalBox
+  SVerticalBox
+  SObjectWidget <Widget_Window_DarkMode_C Widget_Window_DarkMode>
+  SOverlay
+  SBox
+  SObjectWidget <Widget_Popup_C Widget_Popup_C_2147468084>
+  SBox
+  SOverlay
+  SOverlay
+  SSafeZone
+  SScaleBox
+  SObjectWidget <BP_GameUI_C BP_GameUI_C_2147473612>
+  SConstraintCanvas
+  SOverlay
+  SBox
+  SOverlay
+  SVerticalBox
+  SDPIScaler
+  SGameLayerManager
+  SViewport focusable
+  SVerticalBox
+  SOverlay
+  SWindow focusable
+Described: Are you sure you want to go back to the Main Menu?
+
+Windows:
+  SWindow focusable
+    SOverlay
+      SVerticalBox
+        SViewport focusable
+          SGameLayerManager
+            SDPIScaler
+              SVerticalBox
+                SOverlay
+                  SCanvas
+                    SPlayerLayer
+                  SBox
+                    SOverlay
+                      SConstraintCanvas
+                        SObjectWidget <BP_GameUI_C BP_GameUI_C_2147473612>
+                          SScaleBox
+                            SSafeZone
+                              SOverlay
+                                SOverlay
+                                  SConstraintCanvas
+                                    SObjectWidget <BPW_Crosshair_C BPW_Crosshair>
+                                      SImage
+                                    SObjectWidget <Widget_TakeDamage_C Widget_TakeDamage>
+                                      SOverlay
+                                        SOverlay
+                                          SBox
+                                            SScaleBox
+                                              SOverlay
+                                                SOverlay
+                                                  SImage
+                                          SOverlay
+                                        SVerticalBox
+                                    SConstraintCanvas
+                                    SRetainerWidget
+                                      SConstraintCanvas
+                                    SVerticalBox
+                                    SObjectWidget <Widget_Compass_new_C Widget_Compass_new>
+                                      SOverlay
+                                        SConstraintCanvas
+                                          SImage
+                                          SHorizontalBox
+                                            SSpacer
+                                            SImage
+                                            SSpacer
+                                            SImage
+                                            SSpacer
+                                        SBox
+                                          SCompassWidget
+                                        SImage
+                                    SObjectWidget <Widget_HintContainer_C mHUDHints>
+                                      SConstraintCanvas
+                                        SObjectWidget <Widget_ButtonHintBar_PlayerInventory_C mButtonHintBar>
+                                          SHorizontalBox
+                                  SObjectWidget <BPW_WorldObjectHUDIndicator_C mInWorldIndicatorManager>
+                                    SConstraintCanvas
+                                  SOverlay
+                                    SOverlay
+                                    SOverlay
+                                    SOverlay
+                                      SObjectWidget <Widget_PlayerHUD_C Widget_PlayerHUD_C_2147472991>
+                                        SConstraintCanvas
+                                          SImage
+                                          SImage
+                                          SOverlay
+                                          SSafeZone
+                                            SConstraintCanvas
+                                              SRetainerWidget
+                                                SConstraintCanvas
+                                                  SObjectWidget <Widget_HotbarContainer_C Widget_HotbarContainer>
+                                                    SInvalidationPanel
+                                              SRetainerWidget
+                                              SObjectWidget <BPW_SchematicUnlockTitle_C BPW_SchematicUnlockTitle>
+                                                SConstraintCanvas
+                                                  SImage
+                                                  SOverlay
+                                                    SImage
+                                                    SImage
+                                                  SVerticalBox
+                                                    STextBlock "Text Block"
+                                                    STextBlock "Text Block"
+                                                  SVerticalBox
+                                          SVerticalBox
+                                  SObjectWidget <BPW_GameEndCredits_C BPW_GameEndCredits>
+                                    SOverlay
+                                  SConstraintCanvas
+                                    SObjectWidget <Widget_ShoppingList_C mShoppingListWidget>
+                                      SConstraintCanvas
+                                        SImage
+                                        SOverlay
+                                          SButton
+                                          SBox
+                                            SObjectWidget <Widget_Scrollbox_C Widget_Scrollbox>
+                                              SOverlay
+                                                SScrollBox
+                                                  SHorizontalBox
+                                                    SOverlay
+                                                      SScrollPanel
+                                                        SOverlay
+                                                          SBox
+                                                            SVerticalBox
+                                                              SOverlay
+                                                                SVerticalBox
+                                                              SOverlay
+                                                                SVerticalBox
+                                                      SImage
+                                                      SImage
+                                        SButton
+                                    SObjectWidget <Widget_HyperTubePathSelector_C mHypertubeJunctionWidget>
+                                      SSpacer
+                                    SBox
+                                    SHorizontalBox
+                                    SVerticalBox
+                                    SObjectWidget <BPW_AlignableWrapBox_C mNonbuildDisqualifiers>
+                                      SBox
+                                        SConstraintCanvas
+                                  SVerticalBox
+                                    SObjectWidget <BPW_AutosaveNotification_C mAutosaveNotificationWidget>
+                                      SBox
+                                        SVerticalBox
+                                          SOverlay
+                                            SImage
+                                            SHorizontalBox
+                                              SSpacer
+                                              STextBlock
+                                              SSpacer
+                                              SOverlay
+                                                SOverlay
+                                                SOverlay
+                                                  SImage
+                                                SOverlay
+                                                  SImage
+                                          SOverlay
+                                            SObjectWidget <Widget_Window_ContentBackground_DarkMode_C bg>
+                                              SOverlay
+                                                SBackgroundBlur
+                                                SImage
+                                                SImage
+                                            STextBlock
+                                  SScaleBox
+                                    SBox
+                                      SObjectWidget focusable <BP_PauseWidget_C BP_PauseWidget_C_2147470389>
+                                        SOverlay
+                                          SScaleBox
+                                            SBox
+                                              SOverlay
+                                                SBackgroundBlur
+                                                SImage
+                                                SHorizontalBox
+                                                  SOverlay
+                                                    SObjectWidget <Widget_SubMenuBackground_C MainNavigation>
+                                                      SBox
+                                                        SOverlay
+                                                          SOverlay
+                                                            SBox
+                                                              SVerticalBox
+                                                                SVerticalBox
+                                                                  SObjectWidget focusable <Widget_FrontEnd_Button_C mResume>
+                                                                    SOverlay
+                                                                      SButton focusable
+                                                                      SOverlay
+                                                                        STextBlock "Resume Game"
+                                                                      SObjectWidget <Widget_ButtonSpotLight_C Widget_ButtonSpotLight>
+                                                                        SBox
+                                                                          SOverlay
+                                                                            SConstraintCanvas
+                                                                            SBox
+                                                                              SObjectWidget <Widget_ButtonShine_C Widget_ButtonShine>
+                                                                                SOverlay
+                                                                                  SImage
+                                                                  SObjectWidget focusable <Widget_FrontEnd_Button_C mSaveGame>
+                                                                    SOverlay
+                                                                      SButton focusable
+                                                                      SOverlay
+                                                                        STextBlock "Save Game"
+                                                                      SObjectWidget <Widget_ButtonSpotLight_C Widget_ButtonSpotLight>
+                                                                        SBox
+                                                                          SOverlay
+                                                                            SConstraintCanvas
+                                                                            SBox
+                                                                              SObjectWidget <Widget_ButtonShine_C Widget_ButtonShine>
+                                                                                SOverlay
+                                                                                  SImage
+                                                                  SObjectWidget focusable <Widget_FrontEnd_Button_C mLoadGame>
+                                                                    SOverlay
+                                                                      SButton focusable
+                                                                      SOverlay
+                                                                        STextBlock "Load Game"
+                                                                      SObjectWidget <Widget_ButtonSpotLight_C Widget_ButtonSpotLight>
+                                                                        SBox
+                                                                          SOverlay
+                                                                            SConstraintCanvas
+                                                                            SBox
+                                                                              SObjectWidget <Widget_ButtonShine_C Widget_ButtonShine>
+                                                                                SOverlay
+                                                                                  SImage
+                                                                  SSpacer
+                                                                  SObjectWidget focusable <Widget_FrontEnd_Button_C mManageSession>
+                                                                    SOverlay
+                                                                      SButton focusable
+                                                                      SOverlay
+                                                                        STextBlock "Manage Session"
+                                                                      SObjectWidget <Widget_ButtonSpotLight_C Widget_ButtonSpotLight>
+                                                                        SBox
+                                                                          SOverlay
+                                                                            SConstraintCanvas
+                                                                            SBox
+                                                                              SObjectWidget <Widget_ButtonShine_C Widget_ButtonShine>
+                                                                                SOverlay
+                                                                                  SImage
+                                                                  SObjectWidget focusable <Widget_FrontEnd_Button_C mFeedback>
+                                                                    SOverlay
+                                                                      SButton focusable
+                                                                      SOverlay
+                                                                        STextBlock "Go to feedback site"
+                                                                      SObjectWidget <Widget_ButtonSpotLight_C Widget_ButtonSpotLight>
+                                                                        SBox
+                                                                          SOverlay
+                                                                            SConstraintCanvas
+                                                                            SBox
+                                                                              SObjectWidget <Widget_ButtonShine_C Widget_ButtonShine>
+                                                                                SOverlay
+                                                                                  SImage
+                                                                  SObjectWidget focusable <Widget_FrontEnd_Button_C mOptions>
+                                                                    SOverlay
+                                                                      SButton focusable
+                                                                      SOverlay
+                                                                        STextBlock "Options"
+                                                                      SObjectWidget <Widget_ButtonSpotLight_C Widget_ButtonSpotLight>
+                                                                        SBox
+                                                                          SOverlay
+                                                                            SConstraintCanvas
+                                                                            SBox
+                                                                              SObjectWidget <Widget_ButtonShine_C Widget_ButtonShine>
+                                                                                SOverlay
+                                                                                  SImage
+                                                                  SObjectWidget focusable <Widget_FrontEnd_Button_C mServerManager>
+                                                                    SOverlay
+                                                                      SButton focusable
+                                                                      SOverlay
+                                                                        STextBlock "Server Manager"
+                                                                      SObjectWidget <Widget_ButtonSpotLight_C Widget_ButtonSpotLight>
+                                                                        SBox
+                                                                          SOverlay
+                                                                            SConstraintCanvas
+                                                                            SBox
+                                                                              SObjectWidget <Widget_ButtonShine_C Widget_ButtonShine>
+                                                                                SOverlay
+                                                                                  SImage
+                                                                  SSpacer
+                                                                  SObjectWidget focusable <Widget_FrontEnd_Button_C mExitMainMenu>
+                                                                    SOverlay
+                                                                      SButton focusable
+                                                                      SOverlay
+                                                                        STextBlock "Exit to Main Menu"
+                                                                      SObjectWidget <Widget_ButtonSpotLight_C Widget_ButtonSpotLight>
+                                                                        SBox
+                                                                          SOverlay
+                                                                            SConstraintCanvas
+                                                                            SBox
+                                                                              SObjectWidget <Widget_ButtonShine_C Widget_ButtonShine>
+                                                                                SOverlay
+                                                                                  SImage
+                                                                  SObjectWidget focusable <Widget_FrontEnd_Button_C mExitDesktop>
+                                                                    SOverlay
+                                                                      SButton focusable
+                                                                      SOverlay
+                                                                        STextBlock "Exit to Desktop"
+                                                                      SObjectWidget <Widget_ButtonSpotLight_C Widget_ButtonSpotLight>
+                                                                        SBox
+                                                                          SOverlay
+                                                                            SConstraintCanvas
+                                                                            SBox
+                                                                              SObjectWidget <Widget_ButtonShine_C Widget_ButtonShine>
+                                                                                SOverlay
+                                                                                  SImage
+                                                                  SSpacer
+                                                                  SButton focusable
+                                                                    STextBlock "Respawn"
+                                                                  SButton focusable
+                                                                    STextBlock "Photo Mode"
+                                                                  SButton focusable
+                                                                    STextBlock "Open Screenshot Folder"
+                                                                  SSpacer
+                                                                SSpacer
+                                                                SObjectWidget <BPW_OnlineStatus_C BPW_OnlineStatus>
+                                                                  SOverlay
+                                                                    SImage
+                                                                    SVerticalBox
+                                                                      SOverlay
+                                                                        STextBlock "Current Session: dragonborn"
+                                                                      SOverlay
+                                                                        SHorizontalBox
+                                                                          SObjectWidget <Widget_AutoButtonHint_C Widget_AutoButtonHint>
+                                                                          SObjectWidget <BPW_ResourceRandomSeed_C BPW_ResourceRandomSeed>
+                                                                            SOverlay
+                                                                              SBox
+                                                                                SButton
+                                                                                  STextBlock "Show Seed"
+                                                                      SImage
+                                                                      SHorizontalBox
+                                                                        SObjectWidget <BPW_UserIcon_C BPW_UserIcon>
+                                                                          SHorizontalBox
+                                                                            SScaleBox
+                                                                              SImage
+                                                                        SVerticalBox
+                                                                          SObjectWidget <Widget_AutoScrollingContainer_C Widget_AutoScrollingContainer>
+                                                                            SButton
+                                                                              SBox
+                                                                                SScrollBox
+                                                                                  SVerticalBox
+                                                                                    SOverlay
+                                                                                      SScrollPanel
+                                                                                        SBox
+                                                                                          STextBlock "seanslayer1187"
+                                                                                      SImage
+                                                                                      SImage
+                                                                      SImage
+                                                                      ListViewT<ItemType>
+                                                                        SHorizontalBox
+                                                                          SVerticalBox
+                                                                            SListPanel
+                                                                              ObjectTableRowT focusable
+                                                                                SHorizontalBox
+                                                                                  STextBlock "Version:"
+                                                                                  STextBlock "1.2.5.1 CL#520140"
+                                                                          SBox
+                                                                SSpacer
+                                                          SOverlay
+                                                            SImage
+                                                  SBox
+                                                    SWidgetSwitcher
+                                                      SObjectWidget focusable <Widget_ControllerMappings_C Widget_ControllerMappings>
+                                                        SConstraintCanvas
+                                                          SImage
+                                                          SOverlay
+                                                            SImage
+                                                          SOverlay
+                                                            SWidgetSwitcher
+                                                              SObjectWidget <BPW_ControllerScheme_C BPW_MainModeScheme>
+                                                                SOverlay
+                                                                  SObjectWidget <BPW_LayoutXSX_C BPW_LayoutXSX_C_2147469035>
+                                                                    SHorizontalBox
+                                                                      SScaleBox
+                                                                        SScaleBox
+                                                                          SConstraintCanvas
+                                                                            SBox
+                                                                              SImage
+                                                                            SConstraintCanvas
+                                                                              SImage
+                                                                              SImage
+                                                                              SImage
+                                                                              SImage
+                                                                              SImage
+                                                                              SImage
+                                                                              SImage
+                                                                              SImage
+                                                                              SImage
+                                                                              SImage
+                                                                            SConstraintCanvas
+                                                                              SObjectWidget <BPW_ControllerKeysGroup_C KeyMapping_SpecialLeft>
+                                                                                SVerticalBox
+                                                                                  SObjectWidget <BPW_KeyActionsDescription_C BPW_KeyActionsDescription_C_2147469013>
+                                                                                    SOverlay
+                                                                                      SHorizontalBox
+                                                                                        SScaleBox
+                                                                                          SHorizontalBox
+                                                                                            SRichTextBlock "Map, To-Do List, Codex"
+                                                                                        SHorizontalBox
+                                                                                          SImage
+                                                                                      SVerticalBox
+                                                                              SObjectWidget <BPW_ControllerKeysGroup_C KeyMapping_LT>
+                                                                                SVerticalBox
+                                                                                  SObjectWidget <BPW_KeyActionsDescription_C BPW_KeyActionsDescription_C_2147469008>
+                                                                                    SOverlay
+                                                                                      SHorizontalBox
+                                                                                        SScaleBox
+                                                                                          SHorizontalBox
+                                                                                            SRichTextBlock "Dismantle Mode"
+                                                                                        SHorizontalBox
+                                                                                          SImage
+                                                                                      SVerticalBox
+                                                                              SObjectWidget <BPW_ControllerKeysGroup_C KeyMapping_LB>
+                                                                                SVerticalBox
+                                                                                  SObjectWidget <BPW_KeyActionsDescription_C BPW_KeyActionsDescription_C_2147469003>
+                                                                                    SOverlay
+                                                                                      SHorizontalBox
+                                                                                        SScaleBox
+                                                                                          SHorizontalBox
+                                                                                            SRichTextBlock "Build Menu  Hold: Hotbar Radial"
+                                                                                        SHorizontalBox
+                                                                                          SImage
+                                                                                      SVerticalBox
+                                                                              SObjectWidget <BPW_ControllerKeysGroup_C KeyMapping_LeftStick>
+                                                                                SVerticalBox
+                                                                                  SObjectWidget <BPW_KeyActionsDescription_C BPW_KeyActionsDescription_C_2147468998>
+                                                                                    SOverlay
+                                                                                      SHorizontalBox
+                                                                                        SScaleBox
+                                                                                          SHorizontalBox
+                                                                                            SRichTextBlock "Movement"
+                                                                                        SHorizontalBox
+                                                                                          SImage
+                                                                                      SVerticalBox
+                                                                              SObjectWidget <BPW_ControllerKeysGroup_C KeyMapping_LeftStick_Button>
+                                                                                SVerticalBox
+                                                                                  SObjectWidget <BPW_KeyActionsDescription_C BPW_KeyActionsDescription_C_2147468993>
+                                                                                    SOverlay
+                                                                                      SHorizontalBox
+                                                                                        SScaleBox
+                                                                                          SHorizontalBox
+                                                                                            SRichTextBlock "Toggle Sprint"
+                                                                                        SHorizontalBox
+                                                                                          SImage
+                                                                                      SVerticalBox
+                                                                              SObjectWidget <BPW_ControllerKeysGroup_C KeyMapping_DPad_Up>
+                                                                                SVerticalBox
+                                                                                  SObjectWidget <BPW_KeyActionsDescription_C BPW_KeyActionsDescription_C_2147468988>
+                                                                                    SOverlay
+                                                                                      SHorizontalBox
+                                                                                        SScaleBox
+                                                                                          SHorizontalBox
+                                                                                            SRichTextBlock "Scan  Hold: Resource Radial"
+                                                                                        SHorizontalBox
+                                                                                          SImage
+                                                                                      SVerticalBox
+                                                                              SObjectWidget <BPW_ControllerKeysGroup_C KeyMapping_DPad_Right>
+                                                                                SVerticalBox
+                                                                                  SObjectWidget <BPW_KeyActionsDescription_C BPW_KeyActionsDescription_C_2147468983>
+                                                                                    SOverlay
+                                                                                      SHorizontalBox
+                                                                                        SScaleBox
+                                                                                          SHorizontalBox
+                                                                                            SRichTextBlock "Holster Tool"
+                                                                                        SHorizontalBox
+                                                                                          SImage
+                                                                                      SVerticalBox
+                                                                              SObjectWidget <BPW_ControllerKeysGroup_C KeyMapping_DPad_Left>
+                                                                                SVerticalBox
+                                                                                  SObjectWidget <BPW_KeyActionsDescription_C BPW_KeyActionsDescription_C_2147468978>
+                                                                                    SOverlay
+                                                                                      SHorizontalBox
+                                                                                        SScaleBox
+                                                                                          SHorizontalBox
+                                                                                            SRichTextBlock "Hold: Emotes Radial"
+                                                                                        SHorizontalBox
+                                                                                          SImage
+                                                                                      SVerticalBox
+                                                                              SObjectWidget <BPW_ControllerKeysGroup_C KeyMapping_DPad_Down>
+                                                                                SVerticalBox
+                                                                                  SObjectWidget <BPW_KeyActionsDescription_C BPW_KeyActionsDescription_C_2147468973>
+                                                                                    SOverlay
+                                                                                      SHorizontalBox
+                                                                                        SScaleBox
+                                                                                          SHorizontalBox
+                                                                                            SRichTextBlock "Hold: Ammo/Mode Selection"
+                                                                                        SHorizontalBox
+                                                                                          SImage
+                                                                                      SVerticalBox
+                                                                            SConstraintCanvas
+                                                                              SObjectWidget <BPW_ControllerKeysGroup_C KeyMapping_SpecialRight>
+                                                                                SVerticalBox
+                                                                                  SObjectWidget <BPW_KeyActionsDescription_C BPW_KeyActionsDescription_C_2147468968>
+                                                                                    SOverlay
+                                                                                      SHorizontalBox
+                                                                                        SHorizontalBox
+                                                                                          SImage
+                                                                                        SScaleBox
+                                                                                          SHorizontalBox
+                                                                                            SRichTextBlock "Game Menu  Hold: Skip Audio Message"
+                                                                                      SVerticalBox
+                                                                              SObjectWidget <BPW_ControllerKeysGroup_C KeyMapping_RT>
+                                                                                SVerticalBox
+                                                                                  SObjectWidget <BPW_KeyActionsDescription_C BPW_KeyActionsDescription_C_2147468965>
+                                                                                    SOverlay
+                                                                                      SHorizontalBox
+                                                                                        SHorizontalBox
+                                                                                          SImage
+                                                                                        SScaleBox
+                                                                                          SHorizontalBox
+                                                                                            SRichTextBlock "Hold: Tool Specific Radial"
+                                                                                      SVerticalBox
+                                                                              SObjectWidget <BPW_ControllerKeysGroup_C KeyMapping_RB>
+                                                                                SVerticalBox
+                                                                                  SObjectWidget <BPW_KeyActionsDescription_C BPW_KeyActionsDescription_C_2147468962>
+                                                                                    SOverlay
+                                                                                      SHorizontalBox
+                                                                                        SHorizontalBox
+                                                                                          SImage
+                                                                                        SScaleBox
+                                                                                          SHorizontalBox
+                                                                                            SRichTextBlock "Switch Tool  Hold: Tool Radial/Holster"
+                                                                                      SVerticalBox
+                                                                              SObjectWidget <BPW_ControllerKeysGroup_C KeyMapping_FaceButtons_Top>
+                                                                                SVerticalBox
+                                                                                  SObjectWidget <BPW_KeyActionsDescription_C BPW_KeyActionsDescription_C_2147468959>
+                                                                                    SOverlay
+                                                                                      SHorizontalBox
+                                                                                        SHorizontalBox
+                                                                                          SImage
+                                                                                        SScaleBox
+                                                                                          SHorizontalBox
+                                                                                            SRichTextBlock "Inventory"
+                                                                                      SVerticalBox
+                                                                              SObjectWidget <BPW_ControllerKeysGroup_C KeyMapping_FaceButtons_Left>
+                                                                                SVerticalBox
+                                                                                  SObjectWidget <BPW_KeyActionsDescription_C BPW_KeyActionsDescription_C_2147468956>
+                                                                                    SOverlay
+                                                                                      SHorizontalBox
+                                                                                        SHorizontalBox
+                                                                                          SImage
+                                                                                        SScaleBox
+                                                                                          SHorizontalBox
+                                                                                            SRichTextBlock "Reload / Interact  Hold: Toggle Auto-Pickup"
+                                                                                      SVerticalBox
+                                                                              SObjectWidget <BPW_ControllerKeysGroup_C KeyMapping_FaceButtons_Right>
+                                                                                SVerticalBox
+                                                                                  SObjectWidget <BPW_KeyActionsDescription_C BPW_KeyActionsDescription_C_2147468953>
+                                                                                    SOverlay
+                                                                                      SHorizontalBox
+                                                                                        SHorizontalBox
+                                                                                          SImage
+                                                                                        SScaleBox
+                                                                                          SHorizontalBox
+                                                                                            SRichTextBlock "Hold: Crouch/Descend"
+                                                                                      SVerticalBox
+                                                                              SObjectWidget <BPW_ControllerKeysGroup_C KeyMapping_FaceButtons_Bottom>
+                                                                                SVerticalBox
+                                                                                  SObjectWidget <BPW_KeyActionsDescription_C BPW_KeyActionsDescription_C_2147468950>
+                                                                                    SOverlay
+                                                                                      SHorizontalBox
+                                                                                        SHorizontalBox
+                                                                                          SImage
+                                                                                        SScaleBox
+                                                                                          SHorizontalBox
+                                                                                            SRichTextBlock "Jump  Hold: Ascend"
+                                                                                      SVerticalBox
+                                                                              SObjectWidget <BPW_ControllerKeysGroup_C KeyMapping_RightStick>
+                                                                                SVerticalBox
+                                                                                  SObjectWidget <BPW_KeyActionsDescription_C BPW_KeyActionsDescription_C_2147468947>
+                                                                                    SOverlay
+                                                                                      SHorizontalBox
+                                                                                        SHorizontalBox
+                                                                                          SImage
+                                                                                        SScaleBox
+                                                                                          SHorizontalBox
+                                                                                            SRichTextBlock "Aim Camera"
+                                                                                      SVerticalBox
+                                                                              SObjectWidget <BPW_ControllerKeysGroup_C KeyMapping_RightStick_Button>
+                                                                                SVerticalBox
+                                                                                  SObjectWidget <BPW_KeyActionsDescription_C BPW_KeyActionsDescription_C_2147468944>
+                                                                                    SOverlay
+                                                                                      SHorizontalBox
+                                                                                        SHorizontalBox
+                                                                                          SImage
+                                                                                        SScaleBox
+                                                                                          SHorizontalBox
+                                                                                            SRichTextBlock "Ping"
+                                                                                      SVerticalBox
+                                                                            SObjectWidget <BPW_ControllerKeysGroup_C KeyMapping_LT-RT-combo>
+                                                                              SVerticalBox
+                                                                                SObjectWidget <BPW_KeyActionsDescription_C BPW_KeyActionsDescription_C_2147468941>
+                                                                                  SOverlay
+                                                                                    SHorizontalBox
+                                                                                      SScaleBox
+                                                                                    SVerticalBox
+                                                                                      SHorizontalBox
+                                                                                        SImage
+                                                                                        SRichTextBlock "+"
+                                                                                        SImage
+                                                                                      SHorizontalBox
+                                                                                        SRichTextBlock "Detonate Nobelisk Charge"
+                                                          STextBlock "Main mode"
+                                                          SImage
+                                                          SImage
+                                                          SObjectWidget <Widget_AutoButtonHint_C PrevGamemode_AutoButtonHint>
+                                                          SObjectWidget <Widget_AutoButtonHint_C NextGamemode_AutoButtonHint>
+                                  SBox
+                                  SObjectWidget <Widget_RestartNotification_C mRestartNotificationWidget>
+                                    SOverlay
+                                      SOverlay
+                                        SBox
+                                          SImage
+                                        SBox
+                                          SScaleBox
+                                            SBox
+                                              SHorizontalBox
+                                                SOverlay
+                                                  SImage
+                                                  SHorizontalBox
+                                                    SImage
+                                                    SScaleBox
+                                                      STextBlock "Server will restart in"
+                                  SVerticalBox
+                                  STextBlock "1.2.5.1 CL#520140"
+                                SObjectWidget <BPW_CopyNotification_C mCopyNotification>
+                                  SOverlay
+                                    SObjectWidget <Widget_Window_ContentBackground_DarkMode_C mBG>
+                                      SOverlay
+                                        SBackgroundBlur
+                                        SImage
+                                        SImage
+                                    SRichTextBlock "Sample"
+                                SOverlay
+                                  SBackgroundBlur
+                                    SObjectWidget focusable <Widget_FocusGrab_C mPopupModal>
+                                      SSpacer
+                                  SBox
+                                    SObjectWidget <Widget_Popup_C Widget_Popup_C_2147468084>
+                                      SBox
+                                        SOverlay
+                                          SObjectWidget <Widget_Window_DarkMode_C Widget_Window_DarkMode>
+                                            SVerticalBox
+                                              SVerticalBox
+                                                SConstraintCanvas
+                                                  SImage
+                                                  SObjectWidget <Widget_TabsContainer_C Widget_TabsContainer>
+                                                    SHorizontalBox
+                                                      SObjectWidget <Widget_AutoButtonHint_C Widget_AutoButtonHint_PreviousTab>
+                                                      SConstraintCanvas
+                                                        SObjectWidget <Widget_SlidingTabs_Button_C Widget_SlidingTabs_Button_C_2147468015>
+                                                          SButton
+                                                            SOverlay
+                                                              SHorizontalBox
+                                                                SBox
+                                                                  SImage
+                                                                SBox
+                                                                  SObjectWidget <Widget_AutoScrollingContainer_C Widget_AutoScrollingContainer>
+                                                                    SButton
+                                                                      SBox
+                                                                        SScrollBox
+                                                                          SVerticalBox
+                                                                            SOverlay
+                                                                              SScrollPanel
+                                                                                SBox
+                                                                                  STextBlock "Exit to Main Menu"
+                                                                              SImage
+                                                                              SImage
+                                                              SOverlay
+                                                                SObjectWidget <Widget_ButtonSpotLight_C Widget_ButtonSpotLight>
+                                                                  SBox
+                                                                    SOverlay
+                                                                      SConstraintCanvas
+                                                                      SBox
+                                                                        SObjectWidget <Widget_ButtonShine_C Widget_ButtonShine>
+                                                                          SOverlay
+                                                                            SImage
+                                                      SObjectWidget <Widget_AutoButtonHint_C Widget_AutoButtonHint_NextTab>
+                                                SConstraintCanvas
+                                                  SHorizontalBox
+                                                    SBox
+                                                      SOverlay
+                                                        SVerticalBox
+                                                          SOverlay
+                                                            SObjectWidget [FOCUS] focusable <Widget_Window_ContentBackground_DarkMode_C Widget_Window_ContentBackground_DarkMode>
+                                                              SOverlay
+                                                                SBackgroundBlur
+                                                                SImage
+                                                                SImage
+                                                            SBox
+                                                              SObjectWidget <Widget_PopupDefaultText_C Widget_PopupDefaultText_C_2147468018>
+                                                                SBox
+                                                                  STextBlock "Are you sure you want to go back to the Main Menu?"
+                                                          SOverlay
+                                                            SObjectWidget <Widget_Window_AlternateContentBackground_DarkMode_C Widget_Window_AlternateContentBackground_DarkMode>
+                                                              SOverlay
+                                                                SBackgroundBlur
+                                                                SImage
+                                                                SImage
+                                                            SHorizontalBox
+                                                              SOverlay
+                                                                SObjectWidget focusable <Widget_StandardButton_C mConfirmButton>
+                                                                  SButton
+                                                                    SOverlay
+                                                                      SHorizontalBox
+                                                                        SSpacer
+                                                                        SBox
+                                                                        SHorizontalBox
+                                                                          SSpacer
+                                                                          SBox
+                                                                            SImage
+                                                                          SSpacer
+                                                                        SRichTextBlock "Confirm"
+                                                                        SSpacer
+                                                                      SObjectWidget <Widget_ButtonSpotLight_C Widget_ButtonSpotLight>
+                                                                        SBox
+                                                                          SOverlay
+                                                                            SConstraintCanvas
+                                                                            SBox
+                                                                              SObjectWidget <Widget_ButtonShine_C Widget_ButtonShine>
+                                                                                SOverlay
+                                                                                  SImage
+                                                              SObjectWidget <Widget_StandardButton_C Widget_StandardButton_C_2147468007>
+                                                                SButton
+                                                                  SOverlay
+                                                                    SHorizontalBox
+                                                                      SSpacer
+                                                                      SBox
+                                                                      SHorizontalBox
+                                                                        SSpacer
+                                                                        SBox
+                                                                          SImage
+                                                                        SSpacer
+                                                                      SRichTextBlock "Cancel"
+                                                                      SSpacer
+                                                                    SObjectWidget <Widget_ButtonSpotLight_C Widget_ButtonSpotLight>
+                                                                      SBox
+                                                                        SOverlay
+                                                                          SConstraintCanvas
+                                                                          SBox
+                                                                            SObjectWidget <Widget_ButtonShine_C Widget_ButtonShine>
+                                                                              SOverlay
+                                                                                SImage
+                                                    SBox
+                                                      SScaleBox
+                                                        SBox
+                                                  SObjectWidget <Widget_UI_ParticleManager_C Widget_UI_ParticleManager>
+                                                    SBox
+                                                      SConstraintCanvas
+                                                SImage
+                                              SBox
+                                                SOverlay
+                                                  SHorizontalBox
+                                SObjectWidget <Widget_FicsitLogoSplash_C mFicsitLogoSplashWidget>
+                                SObjectWidget <BPW_PortalLoadingScreen_C BPW_PortalLoadingScreen>
+                                SBox
+                                  SObjectWidget <Widget_DirectionalSubtitlesContainer_C Widget_DirectionalSubtitlesContainer>
+                                    SVerticalBox
+                  SVerticalBox
+                  SPopup
+                    STooltipPresenter
+                  SDebugCanvas
+      SPopupLayer

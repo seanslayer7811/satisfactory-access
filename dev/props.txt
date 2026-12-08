@@ -1,0 +1,135 @@
+BPW_DynamicOptionsRow_C BPW_DynamicOptionsRow_C_2147480725
+  [BPW_DynamicOptionsRow_C]
+    UberGraphFrame : StructProperty
+    SubOptionCaret : ObjectProperty = Image SubOptionCaret
+    SizeBox_5 : ObjectProperty = SizeBox SizeBox_5
+    mTitle : ObjectProperty = TextBlock mTitle
+    mTextScrollingContainer : ObjectProperty = Widget_AutoScrollingContainer_C mTextScrollingContainer
+    mSessionWideSettingIcon : ObjectProperty = Image mSessionWideSettingIcon
+    mPendingRestartIcon : ObjectProperty = Image mPendingRestartIcon
+    mPendingApplyIcon : ObjectProperty = Image mPendingApplyIcon
+    mOptionSlot : ObjectProperty = NamedSlot mOptionSlot
+    mCollapseSubOptionButton : ObjectProperty = Button mCollapseSubOptionButton
+    mButtonOptionSlot : ObjectProperty = Button mButtonOptionSlot
+    mButton : ObjectProperty = Button mButton
+    mText : TextProperty = "Title"
+    bShouldBeHidden : BoolProperty = false
+    bIsVisibilityRestricted : BoolProperty = false
+  [FGDynamicOptionsRow]
+    mOnOptionRowHovered : MulticastInlineDelegateProperty
+    mOnOptionRowUnhovered : MulticastInlineDelegateProperty
+    mOnOptionRowBackPressed : MulticastInlineDelegateProperty
+    mOnOptionSlotButtonFocusChanged : MulticastInlineDelegateProperty
+    mWidgetLocator : StructProperty
+    mUserSetting : ObjectProperty = FGUserSetting US_AutomaticClearanceSeparation
+    mOptionInterface : InterfaceProperty
+    mWidgetOptionClass : ClassProperty
+    mValueControllerWidget : ObjectProperty = BPW_OptionsCheckbox_C BPW_OptionsCheckbox_C_2147480721
+    mSubOptions : ArrayProperty
+  [FGUserWidget]
+    Keybindings : ArrayProperty
+    bUseParentKeybindings : BoolProperty = false
+    bIgnoreDefaultKeybindings : BoolProperty = false
+    bAutoConsumeRepeatEventsWithComboKey : BoolProperty = false
+    bSuspendFocusHighlights : BoolProperty = false
+    bEvaluateDPadEventsWithInvalidComboKey : BoolProperty = false
+    FocusHighlights : ArrayProperty
+    bIsPopup : BoolProperty = false
+  [FGBaseWidget]
+    bGlobalFocusChangedEvents : BoolProperty = false
+
+Widget_AutoScrollingContainer_C mTextScrollingContainer
+  [Widget_AutoScrollingContainer_C]
+    UberGraphFrame : StructProperty
+    mScrollbox : ObjectProperty = ScrollBox mScrollbox
+    mButton : ObjectProperty = Button mButton
+    Content : ObjectProperty = NamedSlot Content
+    mScrollT : DoubleProperty = 0
+    mUpdateTime : DoubleProperty = 0.03
+    mScrollTimer : StructProperty
+    mScrollTime : DoubleProperty = 2
+    mOrientation : ByteProperty = 0
+    mAutoScrollCurve : StructProperty
+    mYOffset : DoubleProperty = 0
+    mUseRelativeTime : BoolProperty = false
+    mAdjustedScrollTime : DoubleProperty = 0
+    mReverseScroll : BoolProperty = false
+    mPauseBeforeReturnDuration : DoubleProperty = 0
+    mLooping : BoolProperty = true
+    OnReverseScrollFinished : MulticastInlineDelegateProperty
+
+BPW_OptionsCheckbox_C BPW_OptionsCheckbox_C_2147480721
+  [BPW_OptionsCheckbox_C]
+    UberGraphFrame : StructProperty
+    mTintBorder : ObjectProperty = Border mTintBorder
+    mCheck : ObjectProperty = Image mCheck
+    mButton : ObjectProperty = Button mButton
+    mBG : ObjectProperty = Image mBG
+    mUnchecked : StructProperty
+    mUncheckedPressed : StructProperty
+    mUncheckedHover : StructProperty
+    mChecked : StructProperty
+    mCheckedHover : StructProperty
+    mCheckedPressed : StructProperty
+    mIsChecked : BoolProperty = false
+    OnCheckChanged : MulticastInlineDelegateProperty
+  [BPW_OptionValueController_C]
+    UberGraphFrame : StructProperty
+    mHoveredColor : StructProperty
+    mUnhoveredColor : StructProperty
+    mDarkColor : StructProperty
+  [FGOptionsValueController]
+    mOptionInterface : InterfaceProperty
+    mUserSetting : ObjectProperty = FGUserSetting US_AutomaticClearanceSeparation
+    mParentOptionRow : ObjectProperty = BPW_DynamicOptionsRow_C BPW_DynamicOptionsRow_C_2147480725
+  [FGUserWidget]
+    Keybindings : ArrayProperty
+    bUseParentKeybindings : BoolProperty = false
+    bIgnoreDefaultKeybindings : BoolProperty = false
+    bAutoConsumeRepeatEventsWithComboKey : BoolProperty = false
+    bSuspendFocusHighlights : BoolProperty = false
+    bEvaluateDPadEventsWithInvalidComboKey : BoolProperty = false
+    FocusHighlights : ArrayProperty
+    bIsPopup : BoolProperty = false
+  [FGBaseWidget]
+    bGlobalFocusChangedEvents : BoolProperty = false
+
+BPW_SubCatHdr_Options_C BPW_SubCatHdr_Options_C_2147476189
+  [BPW_SubCatHdr_Options_C]
+    UberGraphFrame : StructProperty
+    mSubcategoryName : ObjectProperty = TextBlock mSubcategoryName
+    mDivider : ObjectProperty = Image mDivider
+    mButtonVBox : ObjectProperty = VerticalBox mButtonVBox
+    mName : TextProperty = "General"
+    mSettingsWidgets : ArrayProperty
+  [FGUserWidget]
+    Keybindings : ArrayProperty
+    bUseParentKeybindings : BoolProperty = false
+    bIgnoreDefaultKeybindings : BoolProperty = false
+    bAutoConsumeRepeatEventsWithComboKey : BoolProperty = false
+    bSuspendFocusHighlights : BoolProperty = false
+    bEvaluateDPadEventsWithInvalidComboKey : BoolProperty = false
+    FocusHighlights : ArrayProperty
+    bIsPopup : BoolProperty = false
+  [FGBaseWidget]
+    bGlobalFocusChangedEvents : BoolProperty = false
+
+Widget_Scrollbox_C mScrollbox
+  [Widget_Scrollbox_C]
+    UberGraphFrame : StructProperty
+    mScrollbox : ObjectProperty = ScrollBox mScrollbox
+    mScrollableContent : ObjectProperty = NamedSlot mScrollableContent
+    mAlwaysShowScrollbar : BoolProperty = false
+    OnObjectDropped : MulticastInlineDelegateProperty
+    mUseDropDelegate : BoolProperty = false
+    mOrientation : ByteProperty = 1
+    mResetScrollOnFocusLoss : BoolProperty = false
+    mScrollInput : DoubleProperty = 0
+    mbIsFocused : BoolProperty = true
+    mbRightStickScrollable : BoolProperty = false
+    mRightStickScrollSpeed : DoubleProperty = 700
+    ScrollSpeed : DoubleProperty = 8
+    ScrollAnimationTimer : StructProperty
+  [FGBaseWidget]
+    bGlobalFocusChangedEvents : BoolProperty = false
+

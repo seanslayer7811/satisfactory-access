@@ -1,0 +1,185 @@
+Focus chain:
+  SViewport focusable
+  SVerticalBox
+  SOverlay
+  SWindow focusable
+Described: Text Block, Server will restart in, 1.2.5.1 CL#520140, Sample, button
+
+Windows:
+  SWindow focusable
+    SOverlay
+      SVerticalBox
+        SViewport [FOCUS] focusable
+          SGameLayerManager
+            SDPIScaler
+              SVerticalBox
+                SOverlay
+                  SCanvas
+                    SPlayerLayer
+                  SBox
+                    SOverlay
+                      SConstraintCanvas
+                        SObjectWidget <BP_GameUI_C BP_GameUI_C_2147473612>
+                          SScaleBox
+                            SSafeZone
+                              SOverlay
+                                SOverlay
+                                  SConstraintCanvas
+                                    SObjectWidget <BPW_Crosshair_C BPW_Crosshair>
+                                      SImage
+                                    SObjectWidget <Widget_TakeDamage_C Widget_TakeDamage>
+                                      SOverlay
+                                        SOverlay
+                                          SBox
+                                            SScaleBox
+                                              SOverlay
+                                                SOverlay
+                                                  SImage
+                                          SOverlay
+                                        SVerticalBox
+                                    SConstraintCanvas
+                                    SRetainerWidget
+                                      SConstraintCanvas
+                                    SVerticalBox
+                                    SObjectWidget <Widget_Compass_new_C Widget_Compass_new>
+                                      SOverlay
+                                        SConstraintCanvas
+                                          SImage
+                                          SHorizontalBox
+                                            SSpacer
+                                            SImage
+                                            SSpacer
+                                            SImage
+                                            SSpacer
+                                        SBox
+                                          SCompassWidget
+                                        SImage
+                                    SObjectWidget <Widget_HintContainer_C mHUDHints>
+                                      SConstraintCanvas
+                                        SWrapBox
+                                  SObjectWidget <BPW_WorldObjectHUDIndicator_C mInWorldIndicatorManager>
+                                    SConstraintCanvas
+                                  SOverlay
+                                    SOverlay
+                                    SOverlay
+                                    SOverlay
+                                      SObjectWidget <Widget_PlayerHUD_C Widget_PlayerHUD_C_2147472991>
+                                        SConstraintCanvas
+                                          SImage
+                                          SImage
+                                          SOverlay
+                                          SSafeZone
+                                            SConstraintCanvas
+                                              SRetainerWidget
+                                                SConstraintCanvas
+                                                  SObjectWidget <Widget_HotbarContainer_C Widget_HotbarContainer>
+                                                    SInvalidationPanel
+                                              SRetainerWidget
+                                              SObjectWidget <BPW_SchematicUnlockTitle_C BPW_SchematicUnlockTitle>
+                                                SConstraintCanvas
+                                                  SImage
+                                                  SOverlay
+                                                    SImage
+                                                    SImage
+                                                  SVerticalBox
+                                                    STextBlock "Text Block"
+                                                    STextBlock "Text Block"
+                                                  SVerticalBox
+                                          SVerticalBox
+                                  SObjectWidget <BPW_GameEndCredits_C BPW_GameEndCredits>
+                                    SOverlay
+                                  SConstraintCanvas
+                                    SObjectWidget <Widget_ShoppingList_C mShoppingListWidget>
+                                      SConstraintCanvas
+                                        SImage
+                                        SOverlay
+                                          SButton
+                                          SBox
+                                            SObjectWidget <Widget_Scrollbox_C Widget_Scrollbox>
+                                              SOverlay
+                                                SScrollBox
+                                                  SHorizontalBox
+                                                    SOverlay
+                                                      SScrollPanel
+                                                        SOverlay
+                                                          SBox
+                                                            SVerticalBox
+                                                              SOverlay
+                                                                SVerticalBox
+                                                              SOverlay
+                                                                SVerticalBox
+                                                      SImage
+                                                      SImage
+                                        SButton
+                                    SObjectWidget <Widget_HyperTubePathSelector_C mHypertubeJunctionWidget>
+                                      SSpacer
+                                    SBox
+                                    SHorizontalBox
+                                    SVerticalBox
+                                    SObjectWidget <BPW_AlignableWrapBox_C mNonbuildDisqualifiers>
+                                      SBox
+                                        SConstraintCanvas
+                                  SVerticalBox
+                                    SObjectWidget <BPW_AutosaveNotification_C mAutosaveNotificationWidget>
+                                      SBox
+                                        SVerticalBox
+                                          SOverlay
+                                            SImage
+                                            SHorizontalBox
+                                              SSpacer
+                                              STextBlock
+                                              SSpacer
+                                              SOverlay
+                                                SOverlay
+                                                SOverlay
+                                                  SImage
+                                                SOverlay
+                                                  SImage
+                                          SOverlay
+                                            SObjectWidget <Widget_Window_ContentBackground_DarkMode_C bg>
+                                              SOverlay
+                                                SBackgroundBlur
+                                                SImage
+                                                SImage
+                                            STextBlock
+                                  SScaleBox
+                                    SBox
+                                  SBox
+                                  SObjectWidget <Widget_RestartNotification_C mRestartNotificationWidget>
+                                    SOverlay
+                                      SOverlay
+                                        SBox
+                                          SImage
+                                        SBox
+                                          SScaleBox
+                                            SBox
+                                              SHorizontalBox
+                                                SOverlay
+                                                  SImage
+                                                  SHorizontalBox
+                                                    SImage
+                                                    SScaleBox
+                                                      STextBlock "Server will restart in"
+                                  SVerticalBox
+                                  STextBlock "1.2.5.1 CL#520140"
+                                SObjectWidget <BPW_CopyNotification_C mCopyNotification>
+                                  SOverlay
+                                    SObjectWidget <Widget_Window_ContentBackground_DarkMode_C mBG>
+                                      SOverlay
+                                        SBackgroundBlur
+                                        SImage
+                                        SImage
+                                    SRichTextBlock "Sample"
+                                SOverlay
+                                  SBackgroundBlur
+                                  SBox
+                                SObjectWidget <Widget_FicsitLogoSplash_C mFicsitLogoSplashWidget>
+                                SObjectWidget <BPW_PortalLoadingScreen_C BPW_PortalLoadingScreen>
+                                SBox
+                                  SObjectWidget <Widget_DirectionalSubtitlesContainer_C Widget_DirectionalSubtitlesContainer>
+                                    SVerticalBox
+                  SVerticalBox
+                  SPopup
+                    STooltipPresenter
+                  SDebugCanvas
+      SPopupLayer

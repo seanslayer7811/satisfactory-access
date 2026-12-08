@@ -1,0 +1,1213 @@
+Focus chain:
+  SButton focusable
+  SBox
+  SHorizontalBox
+  SButton focusable
+  SOverlay
+  SVerticalBox
+  SObjectWidget <BPW_DynamicOptionsRow_C BPW_DynamicOptionsRow_C_2147480756>
+  SVerticalBox
+  SVerticalBox
+  SObjectWidget <BPW_SubCatHdr_Options_C BPW_SubCatHdr_Options_C_2147476195>
+  SVerticalBox
+  SWidgetSwitcher
+  SBox
+  SOverlay
+  SScrollPanel
+  SOverlay
+  SHorizontalBox
+  SScrollBox
+  SOverlay
+  SObjectWidget <Widget_Scrollbox_C mScrollbox>
+  SBox
+  SVerticalBox
+  SBox
+  SOverlay
+  SOverlay
+  SBox
+  SObjectWidget <Widget_SubMenuBackground_C Widget_SubMenuBackground>
+  SHorizontalBox
+  SOverlay
+  SObjectWidget <BPW_Options_C Widget_Options>
+  SWidgetSwitcher
+  SBox
+  SObjectWidget <Widget_MenuSwitcherContainer_C Widget_MenuSwitcherContainer>
+  SOverlay
+  SBox
+  SHorizontalBox
+  SConstraintCanvas
+  SBox
+  SScaleBox
+  SOverlay
+  SObjectWidget <BP_MainMenuWidget_C BP_MainMenuWidget>
+  SBox
+  SOverlay
+  SObjectWidget <BP_FrontEnd_C BP_FrontEnd_C_2147481996>
+  SConstraintCanvas
+  SOverlay
+  SBox
+  SOverlay
+  SVerticalBox
+  SDPIScaler
+  SGameLayerManager
+  SViewport focusable
+  SVerticalBox
+  SOverlay
+  SWindow focusable
+Described: Creature Hostility, Passive, selector
+
+Windows:
+  SWindow focusable
+    SOverlay
+      SVerticalBox
+        SViewport focusable
+          SGameLayerManager
+            SDPIScaler
+              SVerticalBox
+                SOverlay
+                  SCanvas
+                    SPlayerLayer
+                  SBox
+                    SOverlay
+                      SConstraintCanvas
+                        SObjectWidget <BP_FrontEnd_C BP_FrontEnd_C_2147481996>
+                          SOverlay
+                            SImage
+                            SBox
+                              SObjectWidget <BP_MainMenuWidget_C BP_MainMenuWidget>
+                                SOverlay
+                                  SScaleBox
+                                    SBox
+                                      SConstraintCanvas
+                                        SImage
+                                        SHorizontalBox
+                                          SObjectWidget <Widget_SocialMediaButton_C mYouTube>
+                                            SBox
+                                              SButton focusable
+                                                SImage
+                                          SObjectWidget <Widget_SocialMediaButton_C mWiki>
+                                            SBox
+                                              SButton focusable
+                                                SImage
+                                          SObjectWidget <Widget_SocialMediaButton_C mDiscord>
+                                            SBox
+                                              SButton focusable
+                                                SImage
+                                          SObjectWidget <Widget_SocialMediaButton_C mTwitter>
+                                            SBox
+                                              SButton focusable
+                                                SImage
+                                          SObjectWidget <Widget_SocialMediaButton_C mReddit>
+                                            SBox
+                                              SButton focusable
+                                                SImage
+                                          SObjectWidget <Widget_SocialMediaButton_C mFacebook>
+                                            SBox
+                                              SButton focusable
+                                                SImage
+                                          SObjectWidget <Widget_SocialMediaButton_C mInstagram>
+                                            SBox
+                                              SButton focusable
+                                                SImage
+                                        SHorizontalBox
+                                          SObjectWidget <Widget_SubMenuBackground_C MainNavigation>
+                                            SBox
+                                              SOverlay
+                                                SOverlay
+                                                  SBox
+                                                    SOverlay
+                                                      SScaleBox
+                                                        SImage
+                                                      SVerticalBox
+                                                        SObjectWidget focusable <Widget_FrontEnd_Button_C mButtonContinue>
+                                                          SOverlay
+                                                            SButton focusable
+                                                            SOverlay
+                                                              STextBlock "Continue"
+                                                            SObjectWidget <Widget_ButtonSpotLight_C Widget_ButtonSpotLight>
+                                                              SBox
+                                                                SOverlay
+                                                                  SConstraintCanvas
+                                                                  SBox
+                                                                    SObjectWidget <Widget_ButtonShine_C Widget_ButtonShine>
+                                                                      SOverlay
+                                                                        SImage
+                                                        SObjectWidget focusable <Widget_FrontEnd_Button_C mButtonPlay>
+                                                          SOverlay
+                                                            SButton focusable
+                                                            SOverlay
+                                                              STextBlock "New Game"
+                                                            SObjectWidget <Widget_ButtonSpotLight_C Widget_ButtonSpotLight>
+                                                              SBox
+                                                                SOverlay
+                                                                  SConstraintCanvas
+                                                                  SBox
+                                                                    SObjectWidget <Widget_ButtonShine_C Widget_ButtonShine>
+                                                                      SOverlay
+                                                                        SImage
+                                                        SObjectWidget focusable <Widget_FrontEnd_Button_C mButtonJoinGame>
+                                                          SOverlay
+                                                            SButton focusable
+                                                            SOverlay
+                                                              STextBlock "Join Game"
+                                                            SObjectWidget <Widget_ButtonSpotLight_C Widget_ButtonSpotLight>
+                                                              SBox
+                                                                SOverlay
+                                                                  SConstraintCanvas
+                                                                  SBox
+                                                                    SObjectWidget <Widget_ButtonShine_C Widget_ButtonShine>
+                                                                      SOverlay
+                                                                        SImage
+                                                        SObjectWidget focusable <Widget_FrontEnd_Button_C mButtonLoad>
+                                                          SOverlay
+                                                            SButton focusable
+                                                            SOverlay
+                                                              STextBlock "Load"
+                                                            SObjectWidget <Widget_ButtonSpotLight_C Widget_ButtonSpotLight>
+                                                              SBox
+                                                                SOverlay
+                                                                  SConstraintCanvas
+                                                                  SBox
+                                                                    SObjectWidget <Widget_ButtonShine_C Widget_ButtonShine>
+                                                                      SOverlay
+                                                                        SImage
+                                                        SSpacer
+                                                        SObjectWidget focusable <Widget_FrontEnd_Button_C mButtonOptions>
+                                                          SOverlay
+                                                            SButton focusable
+                                                            SOverlay
+                                                              STextBlock "Options"
+                                                              SImage
+                                                            SObjectWidget <Widget_ButtonSpotLight_C Widget_ButtonSpotLight>
+                                                              SBox
+                                                                SOverlay
+                                                                  SConstraintCanvas
+                                                                  SBox
+                                                                    SObjectWidget <Widget_ButtonShine_C Widget_ButtonShine>
+                                                                      SOverlay
+                                                                        SImage
+                                                        SObjectWidget focusable <Widget_FrontEnd_Button_C mButtonOnlineSettings>
+                                                          SOverlay
+                                                            SButton focusable
+                                                            SOverlay
+                                                              STextBlock "Online Settings"
+                                                            SObjectWidget <Widget_ButtonSpotLight_C Widget_ButtonSpotLight>
+                                                              SBox
+                                                                SOverlay
+                                                                  SConstraintCanvas
+                                                                  SBox
+                                                                    SObjectWidget <Widget_ButtonShine_C Widget_ButtonShine>
+                                                                      SOverlay
+                                                                        SImage
+                                                        SObjectWidget focusable <Widget_FrontEnd_Button_C mButtonServerManager>
+                                                          SOverlay
+                                                            SButton focusable
+                                                            SOverlay
+                                                              STextBlock "Server Manager"
+                                                            SObjectWidget <Widget_ButtonSpotLight_C Widget_ButtonSpotLight>
+                                                              SBox
+                                                                SOverlay
+                                                                  SConstraintCanvas
+                                                                  SBox
+                                                                    SObjectWidget <Widget_ButtonShine_C Widget_ButtonShine>
+                                                                      SOverlay
+                                                                        SImage
+                                                        SObjectWidget focusable <Widget_FrontEnd_Button_C mButtonCredits>
+                                                          SOverlay
+                                                            SButton focusable
+                                                            SOverlay
+                                                              STextBlock "Credits"
+                                                            SObjectWidget <Widget_ButtonSpotLight_C Widget_ButtonSpotLight>
+                                                              SBox
+                                                                SOverlay
+                                                                  SConstraintCanvas
+                                                                  SBox
+                                                                    SObjectWidget <Widget_ButtonShine_C Widget_ButtonShine>
+                                                                      SOverlay
+                                                                        SImage
+                                                        SSpacer
+                                                        SObjectWidget focusable <Widget_FrontEnd_Button_C mButtonQuit>
+                                                          SOverlay
+                                                            SButton focusable
+                                                            SOverlay
+                                                              STextBlock "Exit"
+                                                            SObjectWidget <Widget_ButtonSpotLight_C Widget_ButtonSpotLight>
+                                                              SBox
+                                                                SOverlay
+                                                                  SConstraintCanvas
+                                                                  SBox
+                                                                    SObjectWidget <Widget_ButtonShine_C Widget_ButtonShine>
+                                                                      SOverlay
+                                                                        SImage
+                                                        SObjectWidget <BPW_OnlineStatus_C BPW_OnlineStatus>
+                                                          SOverlay
+                                                            SImage
+                                                            SVerticalBox
+                                                              SOverlay
+                                                                SBackgroundBlur
+                                                              SHorizontalBox
+                                                                SObjectWidget <BPW_UserIcon_C BPW_UserIcon>
+                                                                  SHorizontalBox
+                                                                    SScaleBox
+                                                                      SImage
+                                                                SVerticalBox
+                                                                  SObjectWidget <Widget_AutoScrollingContainer_C Widget_AutoScrollingContainer>
+                                                                    SButton
+                                                                      SBox
+                                                                        SScrollBox
+                                                                          SVerticalBox
+                                                                            SOverlay
+                                                                              SScrollPanel
+                                                                                SBox
+                                                                                  STextBlock "seanslayer1187"
+                                                                              SImage
+                                                                              SImage
+                                                              SImage
+                                                              ListViewT<ItemType>
+                                                                SHorizontalBox
+                                                                  SVerticalBox
+                                                                    SListPanel
+                                                                      ObjectTableRowT focusable
+                                                                        SHorizontalBox
+                                                                          STextBlock "Version:"
+                                                                          STextBlock "1.2.5.1 CL#520140"
+                                                                  SBox
+                                                        SSpacer
+                                                SOverlay
+                                                  SImage
+                                          SBox
+                                            SOverlay
+                                              SObjectWidget <Widget_NewsFeed_C mNewsFeed>
+                                                SBox
+                                                  SVerticalBox
+                                                    SButton focusable
+                                                      SOverlay
+                                                        SBox
+                                                          SOverlay
+                                                            SImage
+                                                            SScaleBox
+                                                              SImage
+                                                            SOverlay
+                                                              SBackgroundBlur
+                                                              SImage
+                                                              STextBlock "CORE VALUES DLC EXPANSION TRAILER HERE!"
+                                                              SImage
+                                                    SOverlay
+                                                      SBackgroundBlur
+                                                      SImage
+                                                      SBox
+                                                        SObjectWidget <Widget_Scrollbox_C mNewsFeed_Scrollbox>
+                                                          SOverlay
+                                                            SScrollBox
+                                                              SHorizontalBox
+                                                                SOverlay
+                                                                  SScrollPanel
+                                                                    SOverlay
+                                                                      SBox
+                                                                        SBox
+                                                                          SOverlay
+                                                                            SVerticalBox
+                                                                              SRichTextBlock "Satisfactory - v1.2.5.0 - Build 517554  The Experimental version of Satisfactory is the same as the default version  Hi Pioneers!  Crossplay between Steam, Epic, PlayStation 5® and Xbox Series S|X is now available! - Check our socials for detailed patch notes!  Pioneers can now Construct, Automate, Explore & Exploit in multiplayer together even if they are not on the same platform!  Satisfactory Core Values DLC Expansion has just been announced!   Click the banner for the teaser trailer or Read More for the latest patch notes and stay tuned into our socials for more information!  Tell us about any bugs, issues & feedback on our Questions Site: https://questions.satisfactorygame.com/   Thank you as always for all your support <3"
+                                                                  SImage
+                                                                  SImage
+                                                                SScrollBar
+                                                                  SVerticalBox
+                                                                    SBorder
+                                                                      SScrollBarTrack
+                                                                        SBox
+                                                                          SImage
+                                                                        SBox
+                                                                          SImage
+                                                                        SBorder
+                                                                          SSpacer
+                                                    SHorizontalBox
+                                                      SOverlay
+                                                        SObjectWidget <Widget_AutoButtonHint_C ButtonHint_ReadMore>
+                                                      SObjectWidget <Widget_AutoButtonHint_C ButtonHint_Socials>
+                                              SObjectWidget <Widget_MenuSwitcherContainer_C Widget_MenuSwitcherContainer>
+                                                SBox
+                                                  SWidgetSwitcher
+                                                    SObjectWidget <BPW_Options_C Widget_Options>
+                                                      SOverlay
+                                                        SHorizontalBox
+                                                          SObjectWidget <Widget_SubMenuBackground_C Widget_SubMenuBackground_87>
+                                                            SBox
+                                                              SOverlay
+                                                                SOverlay
+                                                                  SBackgroundBlur
+                                                                  SImage
+                                                                SOverlay
+                                                                  SBox
+                                                                    SVerticalBox
+                                                                      SObjectWidget focusable <Widget_FrontEnd_Button_C Widget_FrontEnd_Button_C_2147478646>
+                                                                        SOverlay
+                                                                          SButton focusable
+                                                                          SOverlay
+                                                                            STextBlock "Gameplay"
+                                                                            SImage
+                                                                          SObjectWidget <Widget_ButtonSpotLight_C Widget_ButtonSpotLight>
+                                                                            SBox
+                                                                              SOverlay
+                                                                                SConstraintCanvas
+                                                                                SBox
+                                                                                  SObjectWidget <Widget_ButtonShine_C Widget_ButtonShine>
+                                                                                    SOverlay
+                                                                                      SImage
+                                                                      SObjectWidget focusable <Widget_FrontEnd_Button_C Widget_FrontEnd_Button_C_2147478638>
+                                                                        SOverlay
+                                                                          SButton focusable
+                                                                          SOverlay
+                                                                            STextBlock "Video"
+                                                                          SObjectWidget <Widget_ButtonSpotLight_C Widget_ButtonSpotLight>
+                                                                            SBox
+                                                                              SOverlay
+                                                                                SConstraintCanvas
+                                                                                SBox
+                                                                                  SObjectWidget <Widget_ButtonShine_C Widget_ButtonShine>
+                                                                                    SOverlay
+                                                                                      SImage
+                                                                      SObjectWidget focusable <Widget_FrontEnd_Button_C Widget_FrontEnd_Button_C_2147478630>
+                                                                        SOverlay
+                                                                          SButton focusable
+                                                                          SOverlay
+                                                                            STextBlock "Audio"
+                                                                          SObjectWidget <Widget_ButtonSpotLight_C Widget_ButtonSpotLight>
+                                                                            SBox
+                                                                              SOverlay
+                                                                                SConstraintCanvas
+                                                                                SBox
+                                                                                  SObjectWidget <Widget_ButtonShine_C Widget_ButtonShine>
+                                                                                    SOverlay
+                                                                                      SImage
+                                                                      SObjectWidget focusable <Widget_FrontEnd_Button_C Widget_FrontEnd_Button_C_2147478622>
+                                                                        SOverlay
+                                                                          SButton focusable
+                                                                          SOverlay
+                                                                            STextBlock "Controls"
+                                                                          SObjectWidget <Widget_ButtonSpotLight_C Widget_ButtonSpotLight>
+                                                                            SBox
+                                                                              SOverlay
+                                                                                SConstraintCanvas
+                                                                                SBox
+                                                                                  SObjectWidget <Widget_ButtonShine_C Widget_ButtonShine>
+                                                                                    SOverlay
+                                                                                      SImage
+                                                                      SObjectWidget focusable <Widget_FrontEnd_Button_C Widget_FrontEnd_Button_C_2147478614>
+                                                                        SOverlay
+                                                                          SButton focusable
+                                                                          SOverlay
+                                                                            STextBlock "Bindings"
+                                                                          SObjectWidget <Widget_ButtonSpotLight_C Widget_ButtonSpotLight>
+                                                                            SBox
+                                                                              SOverlay
+                                                                                SConstraintCanvas
+                                                                                SBox
+                                                                                  SObjectWidget <Widget_ButtonShine_C Widget_ButtonShine>
+                                                                                    SOverlay
+                                                                                      SImage
+                                                                      SObjectWidget focusable <Widget_FrontEnd_Button_C Widget_FrontEnd_Button_C_2147478606>
+                                                                        SOverlay
+                                                                          SButton focusable
+                                                                          SOverlay
+                                                                            STextBlock "User Interface"
+                                                                          SObjectWidget <Widget_ButtonSpotLight_C Widget_ButtonSpotLight>
+                                                                            SBox
+                                                                              SOverlay
+                                                                                SConstraintCanvas
+                                                                                SBox
+                                                                                  SObjectWidget <Widget_ButtonShine_C Widget_ButtonShine>
+                                                                                    SOverlay
+                                                                                      SImage
+                                                                      SObjectWidget focusable <Widget_FrontEnd_Button_C Widget_FrontEnd_Button_C_2147478598>
+                                                                        SOverlay
+                                                                          SButton focusable
+                                                                          SOverlay
+                                                                            STextBlock "Accessibility"
+                                                                          SObjectWidget <Widget_ButtonSpotLight_C Widget_ButtonSpotLight>
+                                                                            SBox
+                                                                              SOverlay
+                                                                                SConstraintCanvas
+                                                                                SBox
+                                                                                  SObjectWidget <Widget_ButtonShine_C Widget_ButtonShine>
+                                                                                    SOverlay
+                                                                                      SImage
+                                                                      SObjectWidget focusable <Widget_FrontEnd_Button_C Widget_FrontEnd_Button_C_2147478590>
+                                                                        SOverlay
+                                                                          SButton focusable
+                                                                          SOverlay
+                                                                            STextBlock "World"
+                                                                          SObjectWidget <Widget_ButtonSpotLight_C Widget_ButtonSpotLight>
+                                                                            SBox
+                                                                              SOverlay
+                                                                                SConstraintCanvas
+                                                                                SBox
+                                                                                  SObjectWidget <Widget_ButtonShine_C Widget_ButtonShine>
+                                                                                    SOverlay
+                                                                                      SImage
+                                                                SOverlay
+                                                                  SImage
+                                                          SObjectWidget <Widget_SubMenuBackground_C Widget_SubMenuBackground>
+                                                            SBox
+                                                              SOverlay
+                                                                SOverlay
+                                                                  SBackgroundBlur
+                                                                  SImage
+                                                                SOverlay
+                                                                  SBox
+                                                                    SVerticalBox
+                                                                      SOverlay
+                                                                        SObjectWidget <Widget_InputBox_C mSearchBar>
+                                                                          SBox
+                                                                            SButton focusable
+                                                                              SOverlay
+                                                                                SImage
+                                                                                SImage
+                                                                                SHorizontalBox
+                                                                                  SSpacer
+                                                                                  SObjectWidget <Widget_AutoButtonHint_C mSearchGamepadHint>
+                                                                                    SHorizontalBox
+                                                                                      SBorder
+                                                                                        SObjectWidget <Widget_ButtonHintSearch_C Widget_ButtonHintSearch_C_2147480760>
+                                                                                          SBox
+                                                                                            SBox
+                                                                                              SImage
+                                                                                  SOverlay
+                                                                                    SEditableText focusable
+                                                                                    STextBlock "Search..."
+                                                                                    STextBlock
+                                                                                  SBox
+                                                                                    SButton focusable
+                                                                                      SBox
+                                                                                        SObjectWidget <Widget_SwitchingImage_C mIconImageSwitcher>
+                                                                                          SOverlay
+                                                                                            SImage
+                                                                                SBox
+                                                                      SBox
+                                                                        SObjectWidget <Widget_Scrollbox_C mScrollbox>
+                                                                          SOverlay
+                                                                            SScrollBox
+                                                                              SHorizontalBox
+                                                                                SOverlay
+                                                                                  SScrollPanel
+                                                                                    SOverlay
+                                                                                      SBox
+                                                                                        SWidgetSwitcher
+                                                                                          SVerticalBox
+                                                                                            SObjectWidget <BPW_SubCatHdr_Options_C BPW_SubCatHdr_Options_C_2147476195>
+                                                                                              SVerticalBox
+                                                                                                STextBlock "Gameplay"
+                                                                                                SImage
+                                                                                                SVerticalBox
+                                                                                                  SObjectWidget <BPW_DynamicOptionsRow_C BPW_DynamicOptionsRow_C_2147480756>
+                                                                                                    SVerticalBox
+                                                                                                      SOverlay
+                                                                                                        SButton focusable
+                                                                                                          SHorizontalBox
+                                                                                                            SObjectWidget <Widget_AutoScrollingContainer_C mTextScrollingContainer>
+                                                                                                              SButton
+                                                                                                                SBox
+                                                                                                                  SScrollBox
+                                                                                                                    SVerticalBox
+                                                                                                                      SOverlay
+                                                                                                                        SScrollPanel
+                                                                                                                          SBox
+                                                                                                                            STextBlock "Creature Hostility"
+                                                                                                                        SImage
+                                                                                                                        SImage
+                                                                                                            SBox
+                                                                                                              SButton [FOCUS] focusable
+                                                                                                                SBox
+                                                                                                                  SObjectWidget <BPW_OptionSelection_C BPW_OptionSelection_C_2147480752>
+                                                                                                                    SOverlay
+                                                                                                                      STextBlock "Passive"
+                                                                                                                      SBorder
+                                                                                                                        SOverlay
+                                                                                                                          SImage
+                                                                                                                          SHorizontalBox
+                                                                                                                            SButton focusable
+                                                                                                                              SOverlay
+                                                                                                                                SImage
+                                                                                                                            SButton focusable
+                                                                                                                              SOverlay
+                                                                                                                                SImage
+                                                                                                  SObjectWidget <BPW_DynamicOptionsRow_C BPW_DynamicOptionsRow_C_2147480748>
+                                                                                                    SVerticalBox
+                                                                                                      SOverlay
+                                                                                                        SButton focusable
+                                                                                                          SHorizontalBox
+                                                                                                            SObjectWidget <Widget_AutoScrollingContainer_C mTextScrollingContainer>
+                                                                                                              SButton
+                                                                                                                SBox
+                                                                                                                  SScrollBox
+                                                                                                                    SVerticalBox
+                                                                                                                      SOverlay
+                                                                                                                        SScrollPanel
+                                                                                                                          SBox
+                                                                                                                            STextBlock "Keep Inventory"
+                                                                                                                        SImage
+                                                                                                                        SImage
+                                                                                                            SBox
+                                                                                                              SButton focusable
+                                                                                                                SBox
+                                                                                                                  SObjectWidget <BPW_OptionSelection_C BPW_OptionSelection_C_2147480744>
+                                                                                                                    SOverlay
+                                                                                                                      STextBlock "Keep Equipment"
+                                                                                                                      SBorder
+                                                                                                                        SOverlay
+                                                                                                                          SImage
+                                                                                                                          SHorizontalBox
+                                                                                                                            SButton focusable
+                                                                                                                              SOverlay
+                                                                                                                                SImage
+                                                                                                                            SButton focusable
+                                                                                                                              SOverlay
+                                                                                                                                SImage
+                                                                                                  SObjectWidget <BPW_DynamicOptionsRow_C BPW_DynamicOptionsRow_C_2147480718>
+                                                                                                    SVerticalBox
+                                                                                                      SOverlay
+                                                                                                        SButton focusable
+                                                                                                          SHorizontalBox
+                                                                                                            SObjectWidget <Widget_AutoScrollingContainer_C mTextScrollingContainer>
+                                                                                                              SButton
+                                                                                                                SBox
+                                                                                                                  SScrollBox
+                                                                                                                    SVerticalBox
+                                                                                                                      SOverlay
+                                                                                                                        SScrollPanel
+                                                                                                                          SBox
+                                                                                                                            STextBlock "Seasonal Events"
+                                                                                                                        SImage
+                                                                                                                        SImage
+                                                                                                            SBox
+                                                                                                              SButton focusable
+                                                                                                                SBox
+                                                                                                                  SObjectWidget <BPW_OptionsCheckbox_C BPW_OptionsCheckbox_C_2147480714>
+                                                                                                                    SOverlay
+                                                                                                                      SBox
+                                                                                                                        SOverlay
+                                                                                                                          SBorder
+                                                                                                                            SButton focusable
+                                                                                                                              SOverlay
+                                                                                                                                SImage
+                                                                                                                          SImage
+                                                                                            SObjectWidget <BPW_SubCatHdr_Options_C BPW_SubCatHdr_Options_C_2147476189>
+                                                                                              SVerticalBox
+                                                                                                STextBlock "General"
+                                                                                                SImage
+                                                                                                SVerticalBox
+                                                                                                  SObjectWidget <BPW_DynamicOptionsRow_C BPW_DynamicOptionsRow_C_2147480740>
+                                                                                                    SVerticalBox
+                                                                                                      SOverlay
+                                                                                                        SButton focusable
+                                                                                                          SHorizontalBox
+                                                                                                            SObjectWidget <Widget_AutoScrollingContainer_C mTextScrollingContainer>
+                                                                                                              SButton
+                                                                                                                SBox
+                                                                                                                  SScrollBox
+                                                                                                                    SVerticalBox
+                                                                                                                      SOverlay
+                                                                                                                        SScrollPanel
+                                                                                                                          SBox
+                                                                                                                            STextBlock "Autosave Interval (minutes)"
+                                                                                                                        SImage
+                                                                                                                        SImage
+                                                                                                            SBox
+                                                                                                              SButton focusable
+                                                                                                                SBox
+                                                                                                                  SObjectWidget <BPW_OptionsSlider_C BPW_OptionsSlider_C_2147480736>
+                                                                                                                    SOverlay
+                                                                                                                      SImage
+                                                                                                                      SHorizontalBox
+                                                                                                                        SOverlay
+                                                                                                                          SProgressBar
+                                                                                                                          SSlider focusable
+                                                                                                                        SOverlay
+                                                                                                                          SImage
+                                                                                                                          SEditableTextBox focusable
+                                                                                                                            SHorizontalBox
+                                                                                                                              SBox
+                                                                                                                                SEditableText focusable "5"
+                                                                                                                              SPopupErrorText
+                                                                                                                                SButton
+                                                                                                                                  SHorizontalBox
+                                                                                                                                    SOverlay
+                                                                                                  SObjectWidget <BPW_DynamicOptionsRow_C BPW_DynamicOptionsRow_C_2147480732>
+                                                                                                    SVerticalBox
+                                                                                                      SOverlay
+                                                                                                        SButton focusable
+                                                                                                          SHorizontalBox
+                                                                                                            SObjectWidget <Widget_AutoScrollingContainer_C mTextScrollingContainer>
+                                                                                                              SButton
+                                                                                                                SBox
+                                                                                                                  SScrollBox
+                                                                                                                    SVerticalBox
+                                                                                                                      SOverlay
+                                                                                                                        SScrollPanel
+                                                                                                                          SBox
+                                                                                                                            STextBlock "Clearance Visibility"
+                                                                                                                        SImage
+                                                                                                                        SImage
+                                                                                                            SBox
+                                                                                                              SButton focusable
+                                                                                                                SBox
+                                                                                                                  SObjectWidget <BPW_OptionsCheckbox_C BPW_OptionsCheckbox_C_2147480728>
+                                                                                                                    SOverlay
+                                                                                                                      SBox
+                                                                                                                        SOverlay
+                                                                                                                          SBorder
+                                                                                                                            SButton focusable
+                                                                                                                              SOverlay
+                                                                                                                                SImage
+                                                                                                                          SImage
+                                                                                                  SObjectWidget <BPW_DynamicOptionsRow_C BPW_DynamicOptionsRow_C_2147480725>
+                                                                                                    SVerticalBox
+                                                                                                      SOverlay
+                                                                                                        SButton focusable
+                                                                                                          SHorizontalBox
+                                                                                                            SObjectWidget <Widget_AutoScrollingContainer_C mTextScrollingContainer>
+                                                                                                              SButton
+                                                                                                                SBox
+                                                                                                                  SScrollBox
+                                                                                                                    SVerticalBox
+                                                                                                                      SOverlay
+                                                                                                                        SScrollPanel
+                                                                                                                          SBox
+                                                                                                                            STextBlock "Automatic Clearance Separation"
+                                                                                                                        SImage
+                                                                                                                        SImage
+                                                                                                            SBox
+                                                                                                              SButton focusable
+                                                                                                                SBox
+                                                                                                                  SObjectWidget <BPW_OptionsCheckbox_C BPW_OptionsCheckbox_C_2147480721>
+                                                                                                                    SOverlay
+                                                                                                                      SBox
+                                                                                                                        SOverlay
+                                                                                                                          SBorder
+                                                                                                                            SButton focusable
+                                                                                                                              SOverlay
+                                                                                                                                SImage
+                                                                                                  SObjectWidget <BPW_DynamicOptionsRow_C BPW_DynamicOptionsRow_C_2147480711>
+                                                                                                    SVerticalBox
+                                                                                                      SOverlay
+                                                                                                        SButton focusable
+                                                                                                          SHorizontalBox
+                                                                                                            SObjectWidget <Widget_AutoScrollingContainer_C mTextScrollingContainer>
+                                                                                                              SButton
+                                                                                                                SBox
+                                                                                                                  SScrollBox
+                                                                                                                    SVerticalBox
+                                                                                                                      SOverlay
+                                                                                                                        SScrollPanel
+                                                                                                                          SBox
+                                                                                                                            STextBlock "Dismantle Crate Placement"
+                                                                                                                        SImage
+                                                                                                                        SImage
+                                                                                                            SBox
+                                                                                                              SButton focusable
+                                                                                                                SBox
+                                                                                                                  SObjectWidget <BPW_Options_DropdownBox_Dynamic_C BPW_Options_DropdownBox_Dynamic_C_2147480707>
+                                                                                                                    SOverlay
+                                                                                                                      SBox
+                                                                                                                        SComboBox< TSharedPtr<FString> > focusable
+                                                                                                                          SButton focusable
+                                                                                                                            SHorizontalBox
+                                                                                                                              SBox
+                                                                                                                                SObjectWidget <BPW_Options_DropdownBox_Row_C BPW_Options_DropdownBox_Row_C_2147476180>
+                                                                                                                                  STextBlock "Next To Player"
+                                                                                                                              SOverlay
+                                                                                                                      SOverlay
+                                                                                                                        SButton focusable
+                                                                                                                        SImage
+                                                                                                  SObjectWidget <BPW_DynamicOptionsRow_C BPW_DynamicOptionsRow_C_2147480704>
+                                                                                                    SVerticalBox
+                                                                                                      SOverlay
+                                                                                                        SButton focusable
+                                                                                                          SHorizontalBox
+                                                                                                            SObjectWidget <Widget_AutoScrollingContainer_C mTextScrollingContainer>
+                                                                                                              SButton
+                                                                                                                SBox
+                                                                                                                  SScrollBox
+                                                                                                                    SVerticalBox
+                                                                                                                      SOverlay
+                                                                                                                        SScrollPanel
+                                                                                                                          SBox
+                                                                                                                            STextBlock "Merge Dismantle Crates"
+                                                                                                                        SImage
+                                                                                                                        SImage
+                                                                                                            SBox
+                                                                                                              SButton focusable
+                                                                                                                SBox
+                                                                                                                  SObjectWidget <BPW_OptionsCheckbox_C BPW_OptionsCheckbox_C_2147480700>
+                                                                                                                    SOverlay
+                                                                                                                      SBox
+                                                                                                                        SOverlay
+                                                                                                                          SBorder
+                                                                                                                            SButton focusable
+                                                                                                                              SOverlay
+                                                                                                                                SImage
+                                                                                                                          SImage
+                                                                                                  SObjectWidget <BPW_DynamicOptionsRow_C BPW_DynamicOptionsRow_C_2147480697>
+                                                                                                    SVerticalBox
+                                                                                                      SOverlay
+                                                                                                        SButton focusable
+                                                                                                          SHorizontalBox
+                                                                                                            SObjectWidget <Widget_AutoScrollingContainer_C mTextScrollingContainer>
+                                                                                                              SButton
+                                                                                                                SBox
+                                                                                                                  SScrollBox
+                                                                                                                    SVerticalBox
+                                                                                                                      SOverlay
+                                                                                                                        SScrollPanel
+                                                                                                                          SBox
+                                                                                                                            STextBlock "Sample Copy Customization"
+                                                                                                                        SImage
+                                                                                                                        SImage
+                                                                                                            SBox
+                                                                                                              SButton focusable
+                                                                                                                SBox
+                                                                                                                  SObjectWidget <BPW_OptionsCheckbox_C BPW_OptionsCheckbox_C_2147480693>
+                                                                                                                    SOverlay
+                                                                                                                      SBox
+                                                                                                                        SOverlay
+                                                                                                                          SBorder
+                                                                                                                            SButton focusable
+                                                                                                                              SOverlay
+                                                                                                                                SImage
+                                                                                                                          SImage
+                                                                                                  SObjectWidget <BPW_DynamicOptionsRow_C BPW_DynamicOptionsRow_C_2147480690>
+                                                                                                    SVerticalBox
+                                                                                                      SOverlay
+                                                                                                        SButton focusable
+                                                                                                          SHorizontalBox
+                                                                                                            SObjectWidget <Widget_AutoScrollingContainer_C mTextScrollingContainer>
+                                                                                                              SButton
+                                                                                                                SBox
+                                                                                                                  SScrollBox
+                                                                                                                    SVerticalBox
+                                                                                                                      SOverlay
+                                                                                                                        SScrollPanel
+                                                                                                                          SBox
+                                                                                                                            STextBlock "Sample Copy Settings"
+                                                                                                                        SImage
+                                                                                                                        SImage
+                                                                                                            SBox
+                                                                                                              SButton focusable
+                                                                                                                SBox
+                                                                                                                  SObjectWidget <BPW_OptionsCheckbox_C BPW_OptionsCheckbox_C_2147480686>
+                                                                                                                    SOverlay
+                                                                                                                      SBox
+                                                                                                                        SOverlay
+                                                                                                                          SBorder
+                                                                                                                            SButton focusable
+                                                                                                                              SOverlay
+                                                                                                                                SImage
+                                                                                                                          SImage
+                                                                                                  SObjectWidget <BPW_DynamicOptionsRow_C BPW_DynamicOptionsRow_C_2147480683>
+                                                                                                    SVerticalBox
+                                                                                                      SOverlay
+                                                                                                        SButton focusable
+                                                                                                          SHorizontalBox
+                                                                                                            SObjectWidget <Widget_AutoScrollingContainer_C mTextScrollingContainer>
+                                                                                                              SButton
+                                                                                                                SBox
+                                                                                                                  SScrollBox
+                                                                                                                    SVerticalBox
+                                                                                                                      SOverlay
+                                                                                                                        SScrollPanel
+                                                                                                                          SBox
+                                                                                                                            STextBlock "Server Restart Schedule"
+                                                                                                                        SImage
+                                                                                                                        SImage
+                                                                                                            SBox
+                                                                                                              SButton focusable
+                                                                                                                SBox
+                                                                                                                  SObjectWidget <BPW_ServerRestartTimeSlot_C BPW_ServerRestartTimeSlot_C_2147480679>
+                                                                                                                    SOverlay
+                                                                                                                      SImage
+                                                                                                                      SHorizontalBox
+                                                                                                                        SOverlay
+                                                                                                                          SProgressBar
+                                                                                                                          SSlider focusable
+                                                                                                                        SOverlay
+                                                                                                                          SImage
+                                                                                                                          SEditableTextBox focusable
+                                                                                                                            SHorizontalBox
+                                                                                                                              SBox
+                                                                                                                                SEditableText focusable "24:00"
+                                                                                                                              SPopupErrorText
+                                                                                                                                SButton
+                                                                                                                                  SHorizontalBox
+                                                                                                                                    SOverlay
+                                                                                                  SObjectWidget <BPW_DynamicOptionsRow_C BPW_DynamicOptionsRow_C_2147480675>
+                                                                                                    SVerticalBox
+                                                                                                      SOverlay
+                                                                                                        SButton focusable
+                                                                                                          SHorizontalBox
+                                                                                                            SObjectWidget <Widget_AutoScrollingContainer_C mTextScrollingContainer>
+                                                                                                              SButton
+                                                                                                                SBox
+                                                                                                                  SScrollBox
+                                                                                                                    SVerticalBox
+                                                                                                                      SOverlay
+                                                                                                                        SScrollPanel
+                                                                                                                          SBox
+                                                                                                                            STextBlock "Always Show Vehicle Paths"
+                                                                                                                        SImage
+                                                                                                                        SImage
+                                                                                                            SBox
+                                                                                                              SButton focusable
+                                                                                                                SBox
+                                                                                                                  SObjectWidget <BPW_OptionsCheckbox_C BPW_OptionsCheckbox_C_2147480671>
+                                                                                                                    SOverlay
+                                                                                                                      SBox
+                                                                                                                        SOverlay
+                                                                                                                          SBorder
+                                                                                                                            SButton focusable
+                                                                                                                              SOverlay
+                                                                                                                                SImage
+                                                                                                  SObjectWidget <BPW_DynamicOptionsRow_C BPW_DynamicOptionsRow_C_2147480668>
+                                                                                                    SVerticalBox
+                                                                                                      SOverlay
+                                                                                                        SButton focusable
+                                                                                                          SHorizontalBox
+                                                                                                            SObjectWidget <Widget_AutoScrollingContainer_C mTextScrollingContainer>
+                                                                                                              SButton
+                                                                                                                SBox
+                                                                                                                  SScrollBox
+                                                                                                                    SVerticalBox
+                                                                                                                      SOverlay
+                                                                                                                        SScrollPanel
+                                                                                                                          SBox
+                                                                                                                            STextBlock "Pause Game in Pause Menu"
+                                                                                                                        SImage
+                                                                                                                        SImage
+                                                                                                            SBox
+                                                                                                              SButton focusable
+                                                                                                                SBox
+                                                                                                                  SObjectWidget <BPW_OptionsCheckbox_C BPW_OptionsCheckbox_C_2147480664>
+                                                                                                                    SOverlay
+                                                                                                                      SBox
+                                                                                                                        SOverlay
+                                                                                                                          SBorder
+                                                                                                                            SButton focusable
+                                                                                                                              SOverlay
+                                                                                                                                SImage
+                                                                                                                          SImage
+                                                                                                  SObjectWidget <BPW_DynamicOptionsRow_C BPW_DynamicOptionsRow_C_2147480661>
+                                                                                                    SVerticalBox
+                                                                                                      SOverlay
+                                                                                                        SButton focusable
+                                                                                                          SHorizontalBox
+                                                                                                            SObjectWidget <Widget_AutoScrollingContainer_C mTextScrollingContainer>
+                                                                                                              SButton
+                                                                                                                SBox
+                                                                                                                  SScrollBox
+                                                                                                                    SVerticalBox
+                                                                                                                      SOverlay
+                                                                                                                        SScrollPanel
+                                                                                                                          SBox
+                                                                                                                            STextBlock "Arachnophobia Mode"
+                                                                                                                        SImage
+                                                                                                                        SImage
+                                                                                                            SBox
+                                                                                                              SButton focusable
+                                                                                                                SBox
+                                                                                                                  SObjectWidget <BPW_OptionsCheckbox_C BPW_OptionsCheckbox_C_2147480657>
+                                                                                                                    SOverlay
+                                                                                                                      SBox
+                                                                                                                        SOverlay
+                                                                                                                          SBorder
+                                                                                                                            SButton focusable
+                                                                                                                              SOverlay
+                                                                                                                                SImage
+                                                                                                  SObjectWidget <BPW_DynamicOptionsRow_C BPW_DynamicOptionsRow_C_2147480647>
+                                                                                                    SVerticalBox
+                                                                                                      SOverlay
+                                                                                                        SButton focusable
+                                                                                                          SHorizontalBox
+                                                                                                            SObjectWidget <Widget_AutoScrollingContainer_C mTextScrollingContainer>
+                                                                                                              SButton
+                                                                                                                SBox
+                                                                                                                  SScrollBox
+                                                                                                                    SVerticalBox
+                                                                                                                      SOverlay
+                                                                                                                        SScrollPanel
+                                                                                                                          SBox
+                                                                                                                            STextBlock "Disable Narrative Messages"
+                                                                                                                        SImage
+                                                                                                                        SImage
+                                                                                                            SBox
+                                                                                                              SButton focusable
+                                                                                                                SBox
+                                                                                                                  SObjectWidget <BPW_OptionsCheckbox_C BPW_OptionsCheckbox_C_2147480643>
+                                                                                                                    SOverlay
+                                                                                                                      SBox
+                                                                                                                        SOverlay
+                                                                                                                          SBorder
+                                                                                                                            SButton focusable
+                                                                                                                              SOverlay
+                                                                                                                                SImage
+                                                                                                  SObjectWidget <BPW_DynamicOptionsRow_C BPW_DynamicOptionsRow_C_2147480640>
+                                                                                                    SVerticalBox
+                                                                                                      SOverlay
+                                                                                                        SButton focusable
+                                                                                                          SHorizontalBox
+                                                                                                            SObjectWidget <Widget_AutoScrollingContainer_C mTextScrollingContainer>
+                                                                                                              SButton
+                                                                                                                SBox
+                                                                                                                  SScrollBox
+                                                                                                                    SVerticalBox
+                                                                                                                      SOverlay
+                                                                                                                        SScrollPanel
+                                                                                                                          SBox
+                                                                                                                            STextBlock "Send Gameplay Data"
+                                                                                                                        SImage
+                                                                                                                        SImage
+                                                                                                            SBox
+                                                                                                              SButton focusable
+                                                                                                                SBox
+                                                                                                                  SObjectWidget <BPW_OptionsCheckbox_C BPW_OptionsCheckbox_C_2147480636>
+                                                                                                                    SOverlay
+                                                                                                                      SBox
+                                                                                                                        SOverlay
+                                                                                                                          SBorder
+                                                                                                                            SButton focusable
+                                                                                                                              SOverlay
+                                                                                                                                SImage
+                                                                                                  SObjectWidget <BPW_DynamicOptionsRow_C BPW_DynamicOptionsRow_C_2147480633>
+                                                                                                    SVerticalBox
+                                                                                                      SOverlay
+                                                                                                        SButton focusable
+                                                                                                          SHorizontalBox
+                                                                                                            SObjectWidget <Widget_AutoScrollingContainer_C mTextScrollingContainer>
+                                                                                                              SButton
+                                                                                                                SBox
+                                                                                                                  SScrollBox
+                                                                                                                    SVerticalBox
+                                                                                                                      SOverlay
+                                                                                                                        SScrollPanel
+                                                                                                                          SBox
+                                                                                                                            STextBlock "Telemetry ID"
+                                                                                                                        SImage
+                                                                                                                        SImage
+                                                                                                            SBox
+                                                                                                              SButton focusable
+                                                                                                                SBox
+                                                                                                                  SObjectWidget <BPW_Options_ShowTelemetryID_C BPW_Options_ShowTelemetryID_C_2147480629>
+                                                                                                                    SOverlay
+                                                                                                                      SBox
+                                                                                                                        SButton
+                                                                                                                          STextBlock "Show"
+                                                                                                  SObjectWidget <BPW_DynamicOptionsRow_C BPW_DynamicOptionsRow_C_2147480626>
+                                                                                                    SVerticalBox
+                                                                                                      SOverlay
+                                                                                                        SButton focusable
+                                                                                                          SHorizontalBox
+                                                                                                            SObjectWidget <Widget_AutoScrollingContainer_C mTextScrollingContainer>
+                                                                                                              SButton
+                                                                                                                SBox
+                                                                                                                  SScrollBox
+                                                                                                                    SVerticalBox
+                                                                                                                      SOverlay
+                                                                                                                        SScrollPanel
+                                                                                                                          SBox
+                                                                                                                            STextBlock "Network Quality"
+                                                                                                                        SImage
+                                                                                                                        SImage
+                                                                                                            SBox
+                                                                                                              SButton focusable
+                                                                                                                SBox
+                                                                                                                  SObjectWidget <BPW_OptionSelection_C BPW_OptionSelection_C_2147480622>
+                                                                                                                    SOverlay
+                                                                                                                      STextBlock "Medium"
+                                                                                                                      SBorder
+                                                                                                                        SOverlay
+                                                                                                                          SImage
+                                                                                                                          SHorizontalBox
+                                                                                                                            SButton focusable
+                                                                                                                              SOverlay
+                                                                                                                                SImage
+                                                                                                                            SButton focusable
+                                                                                                                              SOverlay
+                                                                                                                                SImage
+                                                                                                  SObjectWidget <BPW_DynamicOptionsRow_C BPW_DynamicOptionsRow_C_2147480618>
+                                                                                                    SVerticalBox
+                                                                                                      SOverlay
+                                                                                                        SButton focusable
+                                                                                                          SHorizontalBox
+                                                                                                            SObjectWidget <Widget_AutoScrollingContainer_C mTextScrollingContainer>
+                                                                                                              SButton
+                                                                                                                SBox
+                                                                                                                  SScrollBox
+                                                                                                                    SVerticalBox
+                                                                                                                      SOverlay
+                                                                                                                        SScrollPanel
+                                                                                                                          SBox
+                                                                                                                            STextBlock "Remember Snapping Toggle"
+                                                                                                                        SImage
+                                                                                                                        SImage
+                                                                                                            SBox
+                                                                                                              SButton focusable
+                                                                                                                SBox
+                                                                                                                  SObjectWidget <BPW_OptionsCheckbox_C BPW_OptionsCheckbox_C_2147480614>
+                                                                                                                    SOverlay
+                                                                                                                      SBox
+                                                                                                                        SOverlay
+                                                                                                                          SBorder
+                                                                                                                            SButton focusable
+                                                                                                                              SOverlay
+                                                                                                                                SImage
+                                                                                            SObjectWidget <BPW_SubCatHdr_Options_C BPW_SubCatHdr_Options_C_2147476165>
+                                                                                              SVerticalBox
+                                                                                                STextBlock "Language"
+                                                                                                SImage
+                                                                                                SVerticalBox
+                                                                                                  SObjectWidget <BPW_DynamicOptionsRow_C BPW_DynamicOptionsRow_C_2147480611>
+                                                                                                    SVerticalBox
+                                                                                                      SOverlay
+                                                                                                        SButton focusable
+                                                                                                          SHorizontalBox
+                                                                                                            SObjectWidget <Widget_AutoScrollingContainer_C mTextScrollingContainer>
+                                                                                                              SButton
+                                                                                                                SBox
+                                                                                                                  SScrollBox
+                                                                                                                    SVerticalBox
+                                                                                                                      SOverlay
+                                                                                                                        SScrollPanel
+                                                                                                                          SBox
+                                                                                                                            STextBlock "Language"
+                                                                                                                        SImage
+                                                                                                                        SImage
+                                                                                                            SBox
+                                                                                                              SButton focusable
+                                                                                                                SBox
+                                                                                                                  SObjectWidget <BPW_Option_Language_C BPW_Option_Language_C_2147480607>
+                                                                                                                    SOverlay
+                                                                                                                      SBox
+                                                                                                                        SOverlay
+                                                                                                                          SComboBox< TSharedPtr<FString> > focusable
+                                                                                                                            SButton focusable
+                                                                                                                              SHorizontalBox
+                                                                                                                                SBox
+                                                                                                                                  STextBlock "● English (United States)"
+                                                                                                                                SOverlay
+                                                                                                                      SOverlay
+                                                                                                                        SButton focusable
+                                                                                                                        SImage
+                                                                                            SObjectWidget <BPW_SubCatHdr_Options_C BPW_SubCatHdr_Options_C_2147476161>
+                                                                                              SVerticalBox
+                                                                                                STextBlock "Notifications"
+                                                                                                SImage
+                                                                                                SVerticalBox
+                                                                                                  SObjectWidget <BPW_DynamicOptionsRow_C BPW_DynamicOptionsRow_C_2147480604>
+                                                                                                    SVerticalBox
+                                                                                                      SOverlay
+                                                                                                        SButton focusable
+                                                                                                          SHorizontalBox
+                                                                                                            SObjectWidget <Widget_AutoScrollingContainer_C mTextScrollingContainer>
+                                                                                                              SButton
+                                                                                                                SBox
+                                                                                                                  SScrollBox
+                                                                                                                    SVerticalBox
+                                                                                                                      SOverlay
+                                                                                                                        SScrollPanel
+                                                                                                                          SBox
+                                                                                                                            STextBlock "Autosave Notifications"
+                                                                                                                        SImage
+                                                                                                                        SImage
+                                                                                                            SBox
+                                                                                                              SButton focusable
+                                                                                                                SBox
+                                                                                                                  SObjectWidget <BPW_OptionsCheckbox_C BPW_OptionsCheckbox_C_2147480600>
+                                                                                                                    SOverlay
+                                                                                                                      SBox
+                                                                                                                        SOverlay
+                                                                                                                          SBorder
+                                                                                                                            SButton focusable
+                                                                                                                              SOverlay
+                                                                                                                                SImage
+                                                                                                                          SImage
+                                                                                                  SObjectWidget <BPW_DynamicOptionsRow_C BPW_DynamicOptionsRow_C_2147480597>
+                                                                                                    SVerticalBox
+                                                                                                      SOverlay
+                                                                                                        SButton focusable
+                                                                                                          SHorizontalBox
+                                                                                                            SObjectWidget <Widget_AutoScrollingContainer_C mTextScrollingContainer>
+                                                                                                              SButton
+                                                                                                                SBox
+                                                                                                                  SScrollBox
+                                                                                                                    SVerticalBox
+                                                                                                                      SOverlay
+                                                                                                                        SScrollPanel
+                                                                                                                          SBox
+                                                                                                                            STextBlock "Break Notifications"
+                                                                                                                        SImage
+                                                                                                                        SImage
+                                                                                                            SBox
+                                                                                                              SButton focusable
+                                                                                                                SBox
+                                                                                                                  SObjectWidget <BPW_OptionsCheckbox_C BPW_OptionsCheckbox_C_2147480593>
+                                                                                                                    SOverlay
+                                                                                                                      SBox
+                                                                                                                        SOverlay
+                                                                                                                          SBorder
+                                                                                                                            SButton focusable
+                                                                                                                              SOverlay
+                                                                                                                                SImage
+                                                                                                                          SImage
+                                                                                  SImage
+                                                                                  SImage
+                                                                                SScrollBar
+                                                                                  SVerticalBox
+                                                                                    SBorder
+                                                                                      SScrollBarTrack
+                                                                                        SBox
+                                                                                          SImage
+                                                                                        SBox
+                                                                                          SImage
+                                                                                        SBorder
+                                                                                          SSpacer
+                                                                      SImage
+                                                                      SBox
+                                                                        SHorizontalBox
+                                                                          SVerticalBox
+                                                                            STextBlock "Creature Hostility"
+                                                                            SObjectWidget <Widget_AutoScrollingContainer_C Widget_AutoScrollingContainer>
+                                                                              SButton
+                                                                                SBox
+                                                                                  SScrollBox
+                                                                                    SHorizontalBox
+                                                                                      SOverlay
+                                                                                        SScrollPanel
+                                                                                          SBox
+                                                                                            SRichTextBlock "Adjust the hostility settings for all creatures in the world.    Default - Creatures will attack players on sight.  Passive - Creatures will not attack players or retaliate when attacked by players.  Retaliate - Creatures will only attack when attacked by players."
+                                                                                        SImage
+                                                                                        SImage
+                                                                      SSpacer
+                                                                      SObjectWidget <Widget_ButtonHintBar_C mButtonHintBar>
+                                                                        SOverlay
+                                                                          SWrapBox
+                                                                            SObjectWidget <Widget_ButtonHint_C Widget_ButtonHint_C_2147476618>
+                                                                              SOverlay
+                                                                                SHorizontalBox
+                                                                                  SImage
+                                                                                  SImage
+                                                                                SHorizontalBox
+                                                                                  SOverlay
+                                                                                    SImage
+                                                                                  SSpacer
+                                                                                  STextBlock "Back"
+                                                                SOverlay
+                                                                  SImage
+                                  SObjectWidget <Widget_NetworkErrorPopup_C Widget_NetworkErrorPopup>
+                                    SOverlay
+                            SOverlay
+                              SBackgroundBlur
+                                SObjectWidget focusable <Widget_FocusGrab_C mPopupModal>
+                                  SSpacer
+                              SBox
+                  SVerticalBox
+                  SPopup
+                    STooltipPresenter
+                  SDebugCanvas
+      SPopupLayer

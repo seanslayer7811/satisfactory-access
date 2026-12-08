@@ -1,0 +1,544 @@
+Focus chain:
+  SButton focusable
+  SBorder
+  SOverlay
+  SBox
+  SOverlay
+  SObjectWidget <BPW_OptionsCheckbox_C mSkipIntroCheckbox>
+  SOverlay
+  SBox
+  SHorizontalBox
+  SVerticalBox
+  SBox
+  SHorizontalBox
+  SVerticalBox
+  SBox
+  SVerticalBox
+  SOverlay
+  SVerticalBox
+  SOverlay
+  SBox
+  SOverlay
+  SOverlay
+  SBox
+  SObjectWidget <Widget_SubMenuBackground_C mRootBackground>
+  SObjectWidget <Widget_PlayMenu_Alpha_C Widget_PlayMenu_Alpha>
+  SWidgetSwitcher
+  SBox
+  SObjectWidget <Widget_MenuSwitcherContainer_C Widget_MenuSwitcherContainer>
+  SOverlay
+  SBox
+  SHorizontalBox
+  SConstraintCanvas
+  SBox
+  SScaleBox
+  SOverlay
+  SObjectWidget <BP_MainMenuWidget_C BP_MainMenuWidget>
+  SBox
+  SOverlay
+  SObjectWidget <BP_FrontEnd_C BP_FrontEnd_C_2147467785>
+  SConstraintCanvas
+  SOverlay
+  SBox
+  SOverlay
+  SVerticalBox
+  SDPIScaler
+  SGameLayerManager
+  SViewport focusable
+  SVerticalBox
+  SOverlay
+  SWindow focusable
+Described: Enable to skip the onboarding process and start the game at Tier 1., check box, not checked
+
+Windows:
+  SWindow focusable
+    SOverlay
+      SVerticalBox
+        SViewport focusable
+          SGameLayerManager
+            SDPIScaler
+              SVerticalBox
+                SOverlay
+                  SCanvas
+                    SPlayerLayer
+                  SBox
+                    SOverlay
+                      SConstraintCanvas
+                        SObjectWidget <BP_FrontEnd_C BP_FrontEnd_C_2147467785>
+                          SOverlay
+                            SImage
+                            SBox
+                              SObjectWidget <BP_MainMenuWidget_C BP_MainMenuWidget>
+                                SOverlay
+                                  SScaleBox
+                                    SBox
+                                      SConstraintCanvas
+                                        SImage
+                                        SHorizontalBox
+                                          SObjectWidget <Widget_SocialMediaButton_C mYouTube>
+                                            SBox
+                                              SButton focusable
+                                                SImage
+                                          SObjectWidget <Widget_SocialMediaButton_C mWiki>
+                                            SBox
+                                              SButton focusable
+                                                SImage
+                                          SObjectWidget <Widget_SocialMediaButton_C mDiscord>
+                                            SBox
+                                              SButton focusable
+                                                SImage
+                                          SObjectWidget <Widget_SocialMediaButton_C mTwitter>
+                                            SBox
+                                              SButton focusable
+                                                SImage
+                                          SObjectWidget <Widget_SocialMediaButton_C mReddit>
+                                            SBox
+                                              SButton focusable
+                                                SImage
+                                          SObjectWidget <Widget_SocialMediaButton_C mFacebook>
+                                            SBox
+                                              SButton focusable
+                                                SImage
+                                          SObjectWidget <Widget_SocialMediaButton_C mInstagram>
+                                            SBox
+                                              SButton focusable
+                                                SImage
+                                        SHorizontalBox
+                                          SObjectWidget <Widget_SubMenuBackground_C MainNavigation>
+                                            SBox
+                                              SOverlay
+                                                SOverlay
+                                                  SBox
+                                                    SOverlay
+                                                      SScaleBox
+                                                        SImage
+                                                      SVerticalBox
+                                                        SObjectWidget focusable <Widget_FrontEnd_Button_C mButtonContinue>
+                                                          SOverlay
+                                                            SButton focusable
+                                                            SOverlay
+                                                              STextBlock "Continue"
+                                                            SObjectWidget <Widget_ButtonSpotLight_C Widget_ButtonSpotLight>
+                                                              SBox
+                                                                SOverlay
+                                                                  SConstraintCanvas
+                                                                  SBox
+                                                                    SObjectWidget <Widget_ButtonShine_C Widget_ButtonShine>
+                                                                      SOverlay
+                                                                        SImage
+                                                        SObjectWidget focusable <Widget_FrontEnd_Button_C mButtonPlay>
+                                                          SOverlay
+                                                            SButton focusable
+                                                            SOverlay
+                                                              STextBlock "New Game"
+                                                              SImage
+                                                            SObjectWidget <Widget_ButtonSpotLight_C Widget_ButtonSpotLight>
+                                                              SBox
+                                                                SOverlay
+                                                                  SConstraintCanvas
+                                                                  SBox
+                                                                    SObjectWidget <Widget_ButtonShine_C Widget_ButtonShine>
+                                                                      SOverlay
+                                                                        SImage
+                                                        SObjectWidget focusable <Widget_FrontEnd_Button_C mButtonJoinGame>
+                                                          SOverlay
+                                                            SButton focusable
+                                                            SOverlay
+                                                              STextBlock "Join Game"
+                                                            SObjectWidget <Widget_ButtonSpotLight_C Widget_ButtonSpotLight>
+                                                              SBox
+                                                                SOverlay
+                                                                  SConstraintCanvas
+                                                                  SBox
+                                                                    SObjectWidget <Widget_ButtonShine_C Widget_ButtonShine>
+                                                                      SOverlay
+                                                                        SImage
+                                                        SObjectWidget focusable <Widget_FrontEnd_Button_C mButtonLoad>
+                                                          SOverlay
+                                                            SButton focusable
+                                                            SOverlay
+                                                              STextBlock "Load"
+                                                            SObjectWidget <Widget_ButtonSpotLight_C Widget_ButtonSpotLight>
+                                                              SBox
+                                                                SOverlay
+                                                                  SConstraintCanvas
+                                                                  SBox
+                                                                    SObjectWidget <Widget_ButtonShine_C Widget_ButtonShine>
+                                                                      SOverlay
+                                                                        SImage
+                                                        SSpacer
+                                                        SObjectWidget focusable <Widget_FrontEnd_Button_C mButtonOptions>
+                                                          SOverlay
+                                                            SButton focusable
+                                                            SOverlay
+                                                              STextBlock "Options"
+                                                            SObjectWidget <Widget_ButtonSpotLight_C Widget_ButtonSpotLight>
+                                                              SBox
+                                                                SOverlay
+                                                                  SConstraintCanvas
+                                                                  SBox
+                                                                    SObjectWidget <Widget_ButtonShine_C Widget_ButtonShine>
+                                                                      SOverlay
+                                                                        SImage
+                                                        SObjectWidget focusable <Widget_FrontEnd_Button_C mButtonOnlineSettings>
+                                                          SOverlay
+                                                            SButton focusable
+                                                            SOverlay
+                                                              STextBlock "Online Settings"
+                                                            SObjectWidget <Widget_ButtonSpotLight_C Widget_ButtonSpotLight>
+                                                              SBox
+                                                                SOverlay
+                                                                  SConstraintCanvas
+                                                                  SBox
+                                                                    SObjectWidget <Widget_ButtonShine_C Widget_ButtonShine>
+                                                                      SOverlay
+                                                                        SImage
+                                                        SObjectWidget focusable <Widget_FrontEnd_Button_C mButtonServerManager>
+                                                          SOverlay
+                                                            SButton focusable
+                                                            SOverlay
+                                                              STextBlock "Server Manager"
+                                                            SObjectWidget <Widget_ButtonSpotLight_C Widget_ButtonSpotLight>
+                                                              SBox
+                                                                SOverlay
+                                                                  SConstraintCanvas
+                                                                  SBox
+                                                                    SObjectWidget <Widget_ButtonShine_C Widget_ButtonShine>
+                                                                      SOverlay
+                                                                        SImage
+                                                        SObjectWidget focusable <Widget_FrontEnd_Button_C mButtonCredits>
+                                                          SOverlay
+                                                            SButton focusable
+                                                            SOverlay
+                                                              STextBlock "Credits"
+                                                            SObjectWidget <Widget_ButtonSpotLight_C Widget_ButtonSpotLight>
+                                                              SBox
+                                                                SOverlay
+                                                                  SConstraintCanvas
+                                                                  SBox
+                                                                    SObjectWidget <Widget_ButtonShine_C Widget_ButtonShine>
+                                                                      SOverlay
+                                                                        SImage
+                                                        SSpacer
+                                                        SObjectWidget focusable <Widget_FrontEnd_Button_C mButtonQuit>
+                                                          SOverlay
+                                                            SButton focusable
+                                                            SOverlay
+                                                              STextBlock "Exit"
+                                                            SObjectWidget <Widget_ButtonSpotLight_C Widget_ButtonSpotLight>
+                                                              SBox
+                                                                SOverlay
+                                                                  SConstraintCanvas
+                                                                  SBox
+                                                                    SObjectWidget <Widget_ButtonShine_C Widget_ButtonShine>
+                                                                      SOverlay
+                                                                        SImage
+                                                        SObjectWidget <BPW_OnlineStatus_C BPW_OnlineStatus>
+                                                          SOverlay
+                                                            SImage
+                                                            SVerticalBox
+                                                              SOverlay
+                                                                SBackgroundBlur
+                                                              SHorizontalBox
+                                                                SObjectWidget <BPW_UserIcon_C BPW_UserIcon>
+                                                                  SHorizontalBox
+                                                                    SScaleBox
+                                                                      SImage
+                                                                SVerticalBox
+                                                                  SObjectWidget <Widget_AutoScrollingContainer_C Widget_AutoScrollingContainer>
+                                                                    SButton
+                                                                      SBox
+                                                                        SScrollBox
+                                                                          SVerticalBox
+                                                                            SOverlay
+                                                                              SScrollPanel
+                                                                                SBox
+                                                                                  STextBlock "seanslayer1187"
+                                                                              SImage
+                                                                              SImage
+                                                              SImage
+                                                              ListViewT<ItemType>
+                                                                SHorizontalBox
+                                                                  SVerticalBox
+                                                                    SListPanel
+                                                                      ObjectTableRowT focusable
+                                                                        SHorizontalBox
+                                                                          STextBlock "Version:"
+                                                                          STextBlock "1.2.5.1 CL#520140"
+                                                                  SBox
+                                                        SSpacer
+                                                SOverlay
+                                                  SImage
+                                          SBox
+                                            SOverlay
+                                              SObjectWidget <Widget_NewsFeed_C mNewsFeed>
+                                                SBox
+                                                  SVerticalBox
+                                                    SButton focusable
+                                                      SOverlay
+                                                        SBox
+                                                          SOverlay
+                                                            SImage
+                                                            SScaleBox
+                                                              SImage
+                                                            SOverlay
+                                                              SBackgroundBlur
+                                                              SImage
+                                                              STextBlock "CORE VALUES DLC EXPANSION TRAILER HERE!"
+                                                              SImage
+                                                    SOverlay
+                                                      SBackgroundBlur
+                                                      SImage
+                                                      SBox
+                                                        SObjectWidget <Widget_Scrollbox_C mNewsFeed_Scrollbox>
+                                                          SOverlay
+                                                            SScrollBox
+                                                              SHorizontalBox
+                                                                SOverlay
+                                                                  SScrollPanel
+                                                                    SOverlay
+                                                                      SBox
+                                                                        SBox
+                                                                          SOverlay
+                                                                            SVerticalBox
+                                                                              SRichTextBlock "Satisfactory - v1.2.5.0 - Build 517554  The Experimental version of Satisfactory is the same as the default version  Hi Pioneers!  Crossplay between Steam, Epic, PlayStation 5® and Xbox Series S|X is now available! - Check our socials for detailed patch notes!  Pioneers can now Construct, Automate, Explore & Exploit in multiplayer together even if they are not on the same platform!  Satisfactory Core Values DLC Expansion has just been announced!   Click the banner for the teaser trailer or Read More for the latest patch notes and stay tuned into our socials for more information!  Tell us about any bugs, issues & feedback on our Questions Site: https://questions.satisfactorygame.com/   Thank you as always for all your support <3"
+                                                                  SImage
+                                                                  SImage
+                                                                SScrollBar
+                                                                  SVerticalBox
+                                                                    SBorder
+                                                                      SScrollBarTrack
+                                                                        SBox
+                                                                          SImage
+                                                                        SBox
+                                                                          SImage
+                                                                        SBorder
+                                                                          SSpacer
+                                                    SHorizontalBox
+                                                      SOverlay
+                                                        SObjectWidget <Widget_AutoButtonHint_C ButtonHint_ReadMore>
+                                                      SObjectWidget <Widget_AutoButtonHint_C ButtonHint_Socials>
+                                              SObjectWidget <Widget_MenuSwitcherContainer_C Widget_MenuSwitcherContainer>
+                                                SBox
+                                                  SWidgetSwitcher
+                                                    SObjectWidget <Widget_PlayMenu_Alpha_C Widget_PlayMenu_Alpha>
+                                                      SObjectWidget <Widget_SubMenuBackground_C mRootBackground>
+                                                        SBox
+                                                          SOverlay
+                                                            SOverlay
+                                                              SBackgroundBlur
+                                                              SImage
+                                                            SOverlay
+                                                              SBox
+                                                                SOverlay
+                                                                  SVerticalBox
+                                                                    SOverlay
+                                                                      SVerticalBox
+                                                                        SConstraintCanvas
+                                                                          SObjectWidget <BPW_AreaSelect_Button_C BPW_AreaSelect_Button_C_2147466666>
+                                                                            SButton focusable
+                                                                              SOverlay
+                                                                                SImage
+                                                                                SImage
+                                                                                SVerticalBox
+                                                                                  SOverlay
+                                                                                    SImage
+                                                                                    SVerticalBox
+                                                                                      STextBlock "Starting Area:"
+                                                                                      STextBlock "Rocky Desert"
+                                                                                  SOverlay
+                                                                                    SImage
+                                                                                    STextBlock "Suitable for first-time pioneers."
+                                                                                STextBlock "The textbook example of a FICSIT-approved building location, with balanced resources, space, and distances. Additionally, it is very close to the sea, making water an easy commodity."
+                                                                                SOverlay
+                                                                                  SImage
+                                                                                  SImage
+                                                                          SObjectWidget <BPW_AreaSelect_Button_C BPW_AreaSelect_Button_C_2147466661>
+                                                                            SButton focusable
+                                                                              SOverlay
+                                                                                SImage
+                                                                                SImage
+                                                                                SVerticalBox
+                                                                                  SOverlay
+                                                                                    SImage
+                                                                                    SVerticalBox
+                                                                                      STextBlock "Starting Area:"
+                                                                                      STextBlock "Northern Forest"
+                                                                                  SOverlay
+                                                                                    SImage
+                                                                                    STextBlock "Good for more experienced pioneers."
+                                                                                STextBlock "A lush building location with many height differences and few open areas, challenging conventional building and planning methods. Despite these challenges, it caught our eye due to the richness of its resources."
+                                                                                SOverlay
+                                                                                  SImage
+                                                                                  SImage
+                                                                          SObjectWidget <BPW_AreaSelect_Button_C BPW_AreaSelect_Button_C_2147466656>
+                                                                            SButton focusable
+                                                                              SOverlay
+                                                                                SImage
+                                                                                SImage
+                                                                                SVerticalBox
+                                                                                  SOverlay
+                                                                                    SImage
+                                                                                    SVerticalBox
+                                                                                      STextBlock "Starting Area:"
+                                                                                      STextBlock "Dune Desert"
+                                                                                  SOverlay
+                                                                                    SImage
+                                                                                    STextBlock "Recommended for advanced pioneers."
+                                                                                STextBlock "Initially considered too risky, further investigation has convinced us that this area is viable for building with its large, open spaces and plentiful mining locations. Foliage and water locations are rare and contained, making initial power set-ups challenging."
+                                                                                SOverlay
+                                                                                  SImage
+                                                                                  SImage
+                                                                          SObjectWidget <BPW_AreaSelect_Button_C BPW_AreaSelect_Button_C_2147466675>
+                                                                            SButton focusable
+                                                                              SOverlay
+                                                                                SImage
+                                                                                SImage
+                                                                                SVerticalBox
+                                                                                  SOverlay
+                                                                                    SImage
+                                                                                    SVerticalBox
+                                                                                      STextBlock "Starting Area:"
+                                                                                      STextBlock "Grass Fields"
+                                                                                  SOverlay
+                                                                                    SImage
+                                                                                    STextBlock "Ideal for first-time pioneers."
+                                                                                STextBlock "The first viable building location FICSIT had found, standing out because of its open and relatively flat fields. Considering the distances between mining locations, building outposts and/or large transportation lines may be necessary eventually."
+                                                                                SOverlay
+                                                                                  SImage
+                                                                                  SImage
+                                                                        SBox
+                                                                          SVerticalBox
+                                                                            SVerticalBox
+                                                                              STextBlock "Session Name"
+                                                                              SVerticalBox
+                                                                                SOverlay
+                                                                                  SEditableTextBox focusable
+                                                                                    SHorizontalBox
+                                                                                      SBox
+                                                                                        SEditableText focusable
+                                                                                      SPopupErrorText
+                                                                                        SButton
+                                                                                          SHorizontalBox
+                                                                                            SOverlay
+                                                                                SImage
+                                                                            SHorizontalBox
+                                                                              SBox
+                                                                                SVerticalBox
+                                                                                  STextBlock "Skip Intro"
+                                                                                  SHorizontalBox
+                                                                                    SBox
+                                                                                      SOverlay
+                                                                                        SObjectWidget <BPW_OptionsCheckbox_C mSkipIntroCheckbox>
+                                                                                          SOverlay
+                                                                                            SBox
+                                                                                              SOverlay
+                                                                                                SBorder
+                                                                                                  SButton [FOCUS] focusable
+                                                                                                    SOverlay
+                                                                                                      SImage
+                                                                                        SBorder
+                                                                                    STextBlock "Enable to skip the onboarding process and start the game at Tier 1."
+                                                                        SVerticalBox
+                                                                          SButton focusable
+                                                                            SOverlay
+                                                                              SObjectWidget <Widget_ButtonSpotLight_C mStartButtonSpotlight>
+                                                                                SBox
+                                                                                  SOverlay
+                                                                                    SConstraintCanvas
+                                                                                    SBox
+                                                                                      SObjectWidget focusable <Widget_ButtonShine_C mStartButtonShine>
+                                                                                        SOverlay
+                                                                                          SImage
+                                                                              STextBlock "Start Game"
+                                                                          SObjectWidget focusable <Widget_StandardButton_C ButtonMultiplayer>
+                                                                            SButton
+                                                                              SOverlay
+                                                                                SHorizontalBox
+                                                                                  SSpacer
+                                                                                  SBox
+                                                                                  SHorizontalBox
+                                                                                    SSpacer
+                                                                                    SBox
+                                                                                      SImage
+                                                                                    SSpacer
+                                                                                  SRichTextBlock "Multiplayer Settings"
+                                                                                  SSpacer
+                                                                                SObjectWidget <Widget_ButtonSpotLight_C Widget_ButtonSpotLight>
+                                                                                  SBox
+                                                                                    SOverlay
+                                                                                      SConstraintCanvas
+                                                                                      SBox
+                                                                                        SObjectWidget <Widget_ButtonShine_C Widget_ButtonShine>
+                                                                                          SOverlay
+                                                                                            SImage
+                                                                          SObjectWidget focusable <Widget_StandardButton_C ButtonAGS>
+                                                                            SButton
+                                                                              SOverlay
+                                                                                SHorizontalBox
+                                                                                  SSpacer
+                                                                                  SBox
+                                                                                  SHorizontalBox
+                                                                                    SSpacer
+                                                                                    SBox
+                                                                                      SImage
+                                                                                    SSpacer
+                                                                                  SRichTextBlock "Creative Mode"
+                                                                                  SSpacer
+                                                                                SObjectWidget <Widget_ButtonSpotLight_C Widget_ButtonSpotLight>
+                                                                                  SBox
+                                                                                    SOverlay
+                                                                                      SConstraintCanvas
+                                                                                      SBox
+                                                                                        SObjectWidget <Widget_ButtonShine_C Widget_ButtonShine>
+                                                                                          SOverlay
+                                                                                            SImage
+                                                                          SObjectWidget focusable <Widget_StandardButton_C ButtonGameModes>
+                                                                            SButton
+                                                                              SOverlay
+                                                                                SHorizontalBox
+                                                                                  SSpacer
+                                                                                  SBox
+                                                                                  SHorizontalBox
+                                                                                    SSpacer
+                                                                                    SBox
+                                                                                      SImage
+                                                                                    SSpacer
+                                                                                  SRichTextBlock "Game Modes"
+                                                                                  SSpacer
+                                                                                SObjectWidget <Widget_ButtonSpotLight_C Widget_ButtonSpotLight>
+                                                                                  SBox
+                                                                                    SOverlay
+                                                                                      SConstraintCanvas
+                                                                                      SBox
+                                                                                        SObjectWidget <Widget_ButtonShine_C Widget_ButtonShine>
+                                                                                          SOverlay
+                                                                                            SImage
+                                                                        STextBlock "Session name needs to be at least 3 characters"
+                                                                  SObjectWidget <Widget_ButtonHintBar_C Widget_ButtonHintBar>
+                                                                    SOverlay
+                                                                      SWrapBox
+                                                                        SObjectWidget <Widget_ButtonHint_C Widget_ButtonHint_C_2147463529>
+                                                                          SOverlay
+                                                                            SHorizontalBox
+                                                                              SImage
+                                                                              SImage
+                                                                            SHorizontalBox
+                                                                              SOverlay
+                                                                                SImage
+                                                                              SSpacer
+                                                                              STextBlock "Back"
+                                                            SOverlay
+                                                              SImage
+                                  SObjectWidget <Widget_NetworkErrorPopup_C Widget_NetworkErrorPopup>
+                                    SOverlay
+                            SOverlay
+                              SBackgroundBlur
+                                SObjectWidget focusable <Widget_FocusGrab_C mPopupModal>
+                                  SSpacer
+                              SBox
+                  SVerticalBox
+                  SPopup
+                    STooltipPresenter
+                  SDebugCanvas
+      SPopupLayer
